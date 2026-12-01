@@ -2,36 +2,36 @@
 
 Source: https://github.com/mohitagw15856/pm-claude-skills
 
-**3082 skills · average 99.8/100 · scanned 2026-11-24 with scanner v1**
+**3214 skills · average 99.7/100 · scanned 2026-12-01 with scanner v1**
 
-Grades: A 3072 · B 6 · C 4
+Grades: A 3203 · B 6 · C 5
 
 ## Capability profile
 
 | Tier | What it means | Skills |
 | :-: | --- | --: |
-| T0 text | Text in, text out. Touches nothing. | 962 |
-| T1 read | Reads files in the working directory. | 417 |
-| T2 write | Writes or edits files. | 1383 |
-| T3 exec | Runs shell commands or bundled scripts. | 320 |
+| T0 text | Text in, text out. Touches nothing. | 950 |
+| T1 read | Reads files in the working directory. | 436 |
+| T2 write | Writes or edits files. | 1478 |
+| T3 exec | Runs shell commands or bundled scripts. | 350 |
 | T4 remote | Executes code or instructions fetched from the network. | 0 |
 
 ## What fired
 
 | Detector | Skills | Share |
 | --- | --: | --: |
-| `network-egress` | 69 | 2% |
-| `dotenv-access` | 15 | 0% |
-| `unpinned-install` | 10 | 0% |
+| `network-egress` | 73 | 2% |
+| `dotenv-access` | 16 | 0% |
+| `unpinned-install` | 11 | 0% |
 | `destructive` | 4 | 0% |
 | `instruction-override` | 4 | 0% |
+| `persistence` | 3 | 0% |
+| `env-key-reference` | 3 | 0% |
 | `privilege-escalation` | 2 | 0% |
 | `secret-access` | 2 | 0% |
 | `conceal-from-user` | 2 | 0% |
-| `persistence` | 2 | 0% |
-| `env-key-reference` | 2 | 0% |
 
-## Everything below an A (10)
+## Everything below an A (11)
 
 ### C · 72/100 · `load-testing-plan`
 
@@ -57,15 +57,27 @@ Grades: A 3072 · B 6 · C 4
 
 ### C · 74/100 · `thumbnail-creator`
 
+`plugins/pm-video/skills/thumbnail-creator` — tier 3 (exec)
+
+> Generate article or newsletter thumbnail candidates using the Gemini API from inside Claude Code. Claude reads article copy, proposes composition concepts, writes image generation prompts incorporatin
+
+| Severity | Detector | Where | Context | Evidence |
+| --- | --- | --- | --- | --- |
+| **high** | `persistence` | `SKILL.md:33` | fence | `echo 'export GEMINI_API_KEY=<your-key>' >> ~/.zshrc` |
+| **low** | `env-key-reference` | `SKILL.md:27` | fence | `export GEMINI_API_KEY=<your-key>` |
+| **low** | `unpinned-install` | `SKILL.md:50` | fence | `pip install google-generativeai Pillow requests` |
+
+### C · 74/100 · `thumbnail-creator`
+
 `plugins/pm-writers/skills/thumbnail-creator` — tier 3 (exec)
 
 > Generate article or newsletter thumbnail candidates using the Gemini API from inside Claude Code. Claude reads article copy, proposes composition concepts, writes image generation prompts incorporatin
 
 | Severity | Detector | Where | Context | Evidence |
 | --- | --- | --- | --- | --- |
-| **high** | `persistence` | `SKILL.md:31` | fence | `echo 'export GEMINI_API_KEY=<your-key>' >> ~/.zshrc` |
-| **low** | `env-key-reference` | `SKILL.md:25` | fence | `export GEMINI_API_KEY=<your-key>` |
-| **low** | `unpinned-install` | `SKILL.md:48` | fence | `pip install google-generativeai Pillow requests` |
+| **high** | `persistence` | `SKILL.md:33` | fence | `echo 'export GEMINI_API_KEY=<your-key>' >> ~/.zshrc` |
+| **low** | `env-key-reference` | `SKILL.md:27` | fence | `export GEMINI_API_KEY=<your-key>` |
+| **low** | `unpinned-install` | `SKILL.md:50` | fence | `pip install google-generativeai Pillow requests` |
 
 ### C · 74/100 · `thumbnail-creator`
 
@@ -75,9 +87,9 @@ Grades: A 3072 · B 6 · C 4
 
 | Severity | Detector | Where | Context | Evidence |
 | --- | --- | --- | --- | --- |
-| **high** | `persistence` | `SKILL.md:31` | fence | `echo 'export GEMINI_API_KEY=<your-key>' >> ~/.zshrc` |
-| **low** | `env-key-reference` | `SKILL.md:25` | fence | `export GEMINI_API_KEY=<your-key>` |
-| **low** | `unpinned-install` | `SKILL.md:48` | fence | `pip install google-generativeai Pillow requests` |
+| **high** | `persistence` | `SKILL.md:33` | fence | `echo 'export GEMINI_API_KEY=<your-key>' >> ~/.zshrc` |
+| **low** | `env-key-reference` | `SKILL.md:27` | fence | `export GEMINI_API_KEY=<your-key>` |
+| **low** | `unpinned-install` | `SKILL.md:50` | fence | `pip install google-generativeai Pillow requests` |
 
 ### B · 80/100 · `injection-spotter`
 
