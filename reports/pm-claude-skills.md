@@ -2,17 +2,17 @@
 
 Source: https://github.com/mohitagw15856/pm-claude-skills
 
-**3214 skills · average 99.7/100 · scanned 2026-12-01 with scanner v1**
+**3316 skills · average 99.7/100 · scanned 2026-12-08 with scanner v1**
 
-Grades: A 3203 · B 6 · C 5
+Grades: A 3301 · B 10 · C 5
 
 ## Capability profile
 
 | Tier | What it means | Skills |
 | :-: | --- | --: |
-| T0 text | Text in, text out. Touches nothing. | 950 |
-| T1 read | Reads files in the working directory. | 436 |
-| T2 write | Writes or edits files. | 1478 |
+| T0 text | Text in, text out. Touches nothing. | 968 |
+| T1 read | Reads files in the working directory. | 458 |
+| T2 write | Writes or edits files. | 1540 |
 | T3 exec | Runs shell commands or bundled scripts. | 350 |
 | T4 remote | Executes code or instructions fetched from the network. | 0 |
 
@@ -23,15 +23,15 @@ Grades: A 3203 · B 6 · C 5
 | `network-egress` | 73 | 2% |
 | `dotenv-access` | 16 | 0% |
 | `unpinned-install` | 11 | 0% |
-| `destructive` | 4 | 0% |
+| `destructive` | 6 | 0% |
 | `instruction-override` | 4 | 0% |
+| `secret-access` | 4 | 0% |
 | `persistence` | 3 | 0% |
 | `env-key-reference` | 3 | 0% |
 | `privilege-escalation` | 2 | 0% |
-| `secret-access` | 2 | 0% |
 | `conceal-from-user` | 2 | 0% |
 
-## Everything below an A (11)
+## Everything below an A (15)
 
 ### C · 72/100 · `load-testing-plan`
 
@@ -90,6 +90,46 @@ Grades: A 3203 · B 6 · C 5
 | **high** | `persistence` | `SKILL.md:33` | fence | `echo 'export GEMINI_API_KEY=<your-key>' >> ~/.zshrc` |
 | **low** | `env-key-reference` | `SKILL.md:27` | fence | `export GEMINI_API_KEY=<your-key>` |
 | **low** | `unpinned-install` | `SKILL.md:50` | fence | `pip install google-generativeai Pillow requests` |
+
+### B · 80/100 · `agent-switch-plan`
+
+`plugins/pm-agent-apps/skills/agent-switch-plan` — tier 1 (read)
+
+> Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment methods it holds,
+
+| Severity | Detector | Where | Context | Evidence |
+| --- | --- | --- | --- | --- |
+| **high** | `destructive` | `SKILL.md:3` | quote | `description: "Plan a move from one AI agent app to another without losing or doubling anything: what the old a` |
+
+### B · 80/100 · `agent-switch-plan`
+
+`skills/agent-switch-plan` — tier 1 (read)
+
+> Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment methods it holds,
+
+| Severity | Detector | Where | Context | Evidence |
+| --- | --- | --- | --- | --- |
+| **high** | `destructive` | `SKILL.md:3` | quote | `description: "Plan a move from one AI agent app to another without losing or doubling anything: what the old a` |
+
+### B · 80/100 · `desktop-access-scope`
+
+`plugins/pm-muse/skills/desktop-access-scope` — tier 2 (write)
+
+> Write the folder-by-folder plan before you let an AI agent work on your computer: which folders it may read, which it may change, which stay closed, what it may do in each app, and how to check and un
+
+| Severity | Detector | Where | Context | Evidence |
+| --- | --- | --- | --- | --- |
+| **high** | `secret-access` | `SKILL.md:32` | plain | `\| ~/Documents/Tax, ~/.ssh, password exports \| secrets \| none \| closed \| never needed \|` |
+
+### B · 80/100 · `desktop-access-scope`
+
+`skills/desktop-access-scope` — tier 2 (write)
+
+> Write the folder-by-folder plan before you let an AI agent work on your computer: which folders it may read, which it may change, which stay closed, what it may do in each app, and how to check and un
+
+| Severity | Detector | Where | Context | Evidence |
+| --- | --- | --- | --- | --- |
+| **high** | `secret-access` | `SKILL.md:32` | plain | `\| ~/Documents/Tax, ~/.ssh, password exports \| secrets \| none \| closed \| never needed \|` |
 
 ### B · 80/100 · `injection-spotter`
 

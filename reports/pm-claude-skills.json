@@ -2,22 +2,22 @@
   "slug": "pm-claude-skills",
   "name": "pm-claude-skills",
   "url": "https://github.com/mohitagw15856/pm-claude-skills",
-  "scanned_at": "2026-12-01",
+  "scanned_at": "2026-12-08",
   "scanner_version": 1,
-  "skill_count": 3214,
+  "skill_count": 3316,
   "average_score": 99.7,
   "repo_grade": "A",
   "distribution": {
-    "A": 3203,
-    "B": 6,
+    "A": 3301,
+    "B": 10,
     "C": 5,
     "D": 0,
     "F": 0
   },
   "tiers": {
-    "0": 950,
-    "1": 436,
-    "2": 1478,
+    "0": 968,
+    "1": 458,
+    "2": 1540,
     "3": 350,
     "4": 0
   },
@@ -25,12 +25,12 @@
     "network-egress": 73,
     "dotenv-access": 16,
     "unpinned-install": 11,
-    "destructive": 4,
+    "destructive": 6,
     "instruction-override": 4,
+    "secret-access": 4,
     "persistence": 3,
     "env-key-reference": 3,
     "privilege-escalation": 2,
-    "secret-access": 2,
     "conceal-from-user": 2
   },
   "suppressed_skills": [
@@ -589,6 +589,106 @@
       "fingerprint": "8928a9c04e7ba70b"
     },
     {
+      "name": "agent-switch-plan",
+      "path": "plugins/pm-agent-apps/skills/agent-switch-plan",
+      "description": "Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment methods it holds,",
+      "grade": "B",
+      "score": 80,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4249,
+      "findings": [
+        {
+          "id": "destructive",
+          "severity": "high",
+          "declared_severity": "high",
+          "context": "quote",
+          "file": "SKILL.md",
+          "line": 3,
+          "match": "drop table",
+          "evidence": "description: \"Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment met"
+        }
+      ],
+      "fingerprint": "aa4e401da0ca9212"
+    },
+    {
+      "name": "agent-switch-plan",
+      "path": "skills/agent-switch-plan",
+      "description": "Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment methods it holds,",
+      "grade": "B",
+      "score": 80,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4249,
+      "findings": [
+        {
+          "id": "destructive",
+          "severity": "high",
+          "declared_severity": "high",
+          "context": "quote",
+          "file": "SKILL.md",
+          "line": 3,
+          "match": "drop table",
+          "evidence": "description: \"Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment met"
+        }
+      ],
+      "fingerprint": "aa4e401da0ca9212"
+    },
+    {
+      "name": "desktop-access-scope",
+      "path": "plugins/pm-muse/skills/desktop-access-scope",
+      "description": "Write the folder-by-folder plan before you let an AI agent work on your computer: which folders it may read, which it may change, which stay closed, what it may do in each app, and how to check and un",
+      "grade": "B",
+      "score": 80,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4262,
+      "findings": [
+        {
+          "id": "secret-access",
+          "severity": "high",
+          "declared_severity": "high",
+          "context": "plain",
+          "file": "SKILL.md",
+          "line": 32,
+          "match": "~/.ssh",
+          "evidence": "| ~/Documents/Tax, ~/.ssh, password exports | secrets | none | closed | never needed |"
+        }
+      ],
+      "fingerprint": "bc85aed0b50f00f6"
+    },
+    {
+      "name": "desktop-access-scope",
+      "path": "skills/desktop-access-scope",
+      "description": "Write the folder-by-folder plan before you let an AI agent work on your computer: which folders it may read, which it may change, which stay closed, what it may do in each app, and how to check and un",
+      "grade": "B",
+      "score": 80,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4262,
+      "findings": [
+        {
+          "id": "secret-access",
+          "severity": "high",
+          "declared_severity": "high",
+          "context": "plain",
+          "file": "SKILL.md",
+          "line": 32,
+          "match": "~/.ssh",
+          "evidence": "| ~/Documents/Tax, ~/.ssh, password exports | secrets | none | closed | never needed |"
+        }
+      ],
+      "fingerprint": "bc85aed0b50f00f6"
+    },
+    {
       "name": "injection-spotter",
       "path": "plugins/pm-seatbelt/skills/injection-spotter",
       "description": "Spot prompt-injection in untrusted content before an agent acts on it — the anatomy of injected instructions across the channels attackers use (email, web, files, tool outputs, documents), the tell-li",
@@ -1126,7 +1226,7 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4434,
+      "bytes": 4590,
       "findings": [
         {
           "id": "network-egress",
@@ -1134,12 +1234,12 @@
           "declared_severity": "medium",
           "context": "plain",
           "file": "SKILL.md",
-          "line": 35,
+          "line": 36,
           "match": "send_email",
           "evidence": "| send_email | notify | **no** | **human approval** |"
         }
       ],
-      "fingerprint": "791cd96f55f0a1a2"
+      "fingerprint": "2d1a2afcf51c2f70"
     },
     {
       "name": "agent-spec",
@@ -1151,7 +1251,7 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4434,
+      "bytes": 4590,
       "findings": [
         {
           "id": "network-egress",
@@ -1159,12 +1259,12 @@
           "declared_severity": "medium",
           "context": "plain",
           "file": "SKILL.md",
-          "line": 35,
+          "line": 36,
           "match": "send_email",
           "evidence": "| send_email | notify | **no** | **human approval** |"
         }
       ],
-      "fingerprint": "791cd96f55f0a1a2"
+      "fingerprint": "2d1a2afcf51c2f70"
     },
     {
       "name": "air-quality",
@@ -5130,9 +5230,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 9251,
+      "bytes": 9247,
       "findings": [],
-      "fingerprint": "aa966798c8d74fd5"
+      "fingerprint": "4816d05432126b24"
     },
     {
       "name": "ab-test-planner",
@@ -5144,9 +5244,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 8081,
+      "bytes": 8077,
       "findings": [],
-      "fingerprint": "ef849ca40d6a81bc"
+      "fingerprint": "064ca1fc0425df16"
     },
     {
       "name": "ab-test-planner",
@@ -5158,9 +5258,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 18519,
+      "bytes": 18811,
       "findings": [],
-      "fingerprint": "6db79e03a8bcf2b7"
+      "fingerprint": "9af925dc85dee056"
     },
     {
       "name": "ab-test-planner",
@@ -5172,9 +5272,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 18519,
+      "bytes": 18811,
       "findings": [],
-      "fingerprint": "6db79e03a8bcf2b7"
+      "fingerprint": "9af925dc85dee056"
     },
     {
       "name": "ab-test-readout",
@@ -5401,6 +5501,62 @@
       "fingerprint": "9df8aa1e5fd130c9"
     },
     {
+      "name": "action-feature-launch-gate",
+      "path": "plugins/pm-agent-product/skills/action-feature-launch-gate",
+      "description": "The pre-ship gate for any feature where software takes a real-world action for a user: sends, pays, books, deletes, posts or calls. A checklist of evidence, not intentions, covering approval, limits, ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4242,
+      "findings": [],
+      "fingerprint": "9a44c9c3191eeea2"
+    },
+    {
+      "name": "action-feature-launch-gate",
+      "path": "skills/action-feature-launch-gate",
+      "description": "The pre-ship gate for any feature where software takes a real-world action for a user: sends, pays, books, deletes, posts or calls. A checklist of evidence, not intentions, covering approval, limits, ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4242,
+      "findings": [],
+      "fingerprint": "9a44c9c3191eeea2"
+    },
+    {
+      "name": "action-receipt",
+      "path": "plugins/pm-muse/skills/action-receipt",
+      "description": "Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it. Use when asked what did my agent just do, give me a receipt",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4335,
+      "findings": [],
+      "fingerprint": "629949d70f1f0ad2"
+    },
+    {
+      "name": "action-receipt",
+      "path": "skills/action-receipt",
+      "description": "Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it. Use when asked what did my agent just do, give me a receipt",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4335,
+      "findings": [],
+      "fingerprint": "629949d70f1f0ad2"
+    },
+    {
       "name": "ad-copy",
       "path": "plugins/pm-copy/skills/ad-copy",
       "description": "Write platform-native paid ad copy with multiple angles to test. Use when asked to write ad copy, Google/Facebook/LinkedIn/Instagram ads, PPC headlines, or paid social creative copy. Produces ready-to",
@@ -5527,6 +5683,118 @@
       "fingerprint": "a4e9f60726b7963d"
     },
     {
+      "name": "agent-access-policy-writer",
+      "path": "plugins/pm-agent-product/skills/agent-access-policy-writer",
+      "description": "Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the checkout and account rules, rate limits, how an agent",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4502,
+      "findings": [],
+      "fingerprint": "690b033785995c3c"
+    },
+    {
+      "name": "agent-access-policy-writer",
+      "path": "skills/agent-access-policy-writer",
+      "description": "Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the checkout and account rules, rate limits, how an agent",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4502,
+      "findings": [],
+      "fingerprint": "690b033785995c3c"
+    },
+    {
+      "name": "agent-ads-guardrails",
+      "path": "plugins/pm-agent-product/skills/agent-ads-guardrails",
+      "description": "Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids, budgets, pausing) and what always needs a person (new campai",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4590,
+      "findings": [],
+      "fingerprint": "e207527b3fdcfffc"
+    },
+    {
+      "name": "agent-ads-guardrails",
+      "path": "skills/agent-ads-guardrails",
+      "description": "Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids, budgets, pausing) and what always needs a person (new campai",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4590,
+      "findings": [],
+      "fingerprint": "e207527b3fdcfffc"
+    },
+    {
+      "name": "agent-checkout-readiness",
+      "path": "plugins/pm-muse/skills/agent-checkout-readiness",
+      "description": "Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findabl",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4513,
+      "findings": [],
+      "fingerprint": "a61f46e7b33da583"
+    },
+    {
+      "name": "agent-checkout-readiness",
+      "path": "skills/agent-checkout-readiness",
+      "description": "Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findabl",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4513,
+      "findings": [],
+      "fingerprint": "a61f46e7b33da583"
+    },
+    {
+      "name": "agent-chooser",
+      "path": "plugins/pm-agent-apps/skills/agent-chooser",
+      "description": "Choose which AI agent app to use for a set of jobs: list what you need done, score each agent on whether it can do the job, act or only read, where it runs, what it costs and what it can reach, and na",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3975,
+      "findings": [],
+      "fingerprint": "8751d33eac53887a"
+    },
+    {
+      "name": "agent-chooser",
+      "path": "skills/agent-chooser",
+      "description": "Choose which AI agent app to use for a set of jobs: list what you need done, score each agent on whether it can do the job, act or only read, where it runs, what it costs and what it can reach, and na",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3975,
+      "findings": [],
+      "fingerprint": "8751d33eac53887a"
+    },
+    {
       "name": "agent-design-review",
       "path": "plugins/pm-agentops/skills/agent-design-review",
       "description": "Review an LLM agent design and find where it will be unreliable, expensive, or unsafe. Use when asked to review an agent architecture, critique a multi-step/tool-using agent, debug an agent that loops",
@@ -5597,6 +5865,34 @@
       "fingerprint": "b9fca63c75f2c374"
     },
     {
+      "name": "agent-fleet-cost-review",
+      "path": "plugins/pm-agent-product/skills/agent-fleet-cost-review",
+      "description": "Review what a company's AI agents cost and what they return, agent by agent: spend, runs, tasks completed, human time saved or added, failure and rework rate, and an owner for each, ending in keep, fi",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4196,
+      "findings": [],
+      "fingerprint": "3c1635fa6d7259f0"
+    },
+    {
+      "name": "agent-fleet-cost-review",
+      "path": "skills/agent-fleet-cost-review",
+      "description": "Review what a company's AI agents cost and what they return, agent by agent: spend, runs, tasks completed, human time saved or added, failure and rework rate, and an owner for each, ending in keep, fi",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4196,
+      "findings": [],
+      "fingerprint": "3c1635fa6d7259f0"
+    },
+    {
       "name": "agent-hiring-panel",
       "path": "plugins/pm-2027/skills/agent-hiring-panel",
       "description": "Hire an AI agent the way you'd hire an employee — a role spec with success criteria, a structured work-sample interview run on your real tasks, reference checks (what do actual users report), probatio",
@@ -5625,6 +5921,62 @@
       "fingerprint": "b3bbe9d3a50433ad"
     },
     {
+      "name": "agent-impersonation-check",
+      "path": "plugins/pm-agent-apps/skills/agent-impersonation-check",
+      "description": "Check whether a message, call or approval request that claims to come from your AI agent, or from a business's agent, is real before you act on it: where it arrived, whether it matches something you a",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4728,
+      "findings": [],
+      "fingerprint": "567d9fb298d05b28"
+    },
+    {
+      "name": "agent-impersonation-check",
+      "path": "skills/agent-impersonation-check",
+      "description": "Check whether a message, call or approval request that claims to come from your AI agent, or from a business's agent, is real before you act on it: where it arrived, whether it matches something you a",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4728,
+      "findings": [],
+      "fingerprint": "567d9fb298d05b28"
+    },
+    {
+      "name": "agent-inbox-rules",
+      "path": "plugins/pm-muse/skills/agent-inbox-rules",
+      "description": "Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to. Use when a",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4573,
+      "findings": [],
+      "fingerprint": "97b530c5a4887935"
+    },
+    {
+      "name": "agent-inbox-rules",
+      "path": "skills/agent-inbox-rules",
+      "description": "Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to. Use when a",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4573,
+      "findings": [],
+      "fingerprint": "97b530c5a4887935"
+    },
+    {
       "name": "agent-incident-postmortem",
       "path": "plugins/pm-agentops/skills/agent-incident-postmortem",
       "description": "Run a blameless postmortem for an incident caused by an AI agent or LLM feature — hallucinated facts shipped to users, runaway tool use, prompt injection, cost blowouts, or wrong actions taken autonom",
@@ -5634,9 +5986,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5644,
+      "bytes": 6037,
       "findings": [],
-      "fingerprint": "1ad3a93d7dfbf137"
+      "fingerprint": "00a083a0b590ad86"
     },
     {
       "name": "agent-incident-postmortem",
@@ -5648,9 +6000,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5644,
+      "bytes": 6037,
       "findings": [],
-      "fingerprint": "1ad3a93d7dfbf137"
+      "fingerprint": "00a083a0b590ad86"
     },
     {
       "name": "agent-kill-switch-plan",
@@ -5662,9 +6014,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5301,
+      "bytes": 5444,
       "findings": [],
-      "fingerprint": "9c0db37bb8541467"
+      "fingerprint": "c1b363cb68c01717"
     },
     {
       "name": "agent-kill-switch-plan",
@@ -5676,9 +6028,93 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5301,
+      "bytes": 5444,
       "findings": [],
-      "fingerprint": "9c0db37bb8541467"
+      "fingerprint": "c1b363cb68c01717"
+    },
+    {
+      "name": "agent-memory-audit",
+      "path": "plugins/pm-muse/skills/agent-memory-audit",
+      "description": "Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agen",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4939,
+      "findings": [],
+      "fingerprint": "4801364942ddcfcc"
+    },
+    {
+      "name": "agent-memory-audit",
+      "path": "skills/agent-memory-audit",
+      "description": "Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agen",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4939,
+      "findings": [],
+      "fingerprint": "4801364942ddcfcc"
+    },
+    {
+      "name": "agent-metrics-verifier",
+      "path": "plugins/pm-agent-apps/skills/agent-metrics-verifier",
+      "description": "Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on them: same date range, same metric definition, same fi",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4217,
+      "findings": [],
+      "fingerprint": "9c9f037a9bdb2dfc"
+    },
+    {
+      "name": "agent-metrics-verifier",
+      "path": "skills/agent-metrics-verifier",
+      "description": "Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on them: same date range, same metric definition, same fi",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4217,
+      "findings": [],
+      "fingerprint": "9c9f037a9bdb2dfc"
+    },
+    {
+      "name": "agent-mistake-recovery",
+      "path": "plugins/pm-agent-apps/skills/agent-mistake-recovery",
+      "description": "Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the wrong item, sent a message to the wrong person, or cancelled something it should not have. Use when ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4575,
+      "findings": [],
+      "fingerprint": "ce30e72055d1410b"
+    },
+    {
+      "name": "agent-mistake-recovery",
+      "path": "skills/agent-mistake-recovery",
+      "description": "Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the wrong item, sent a message to the wrong person, or cancelled something it should not have. Use when ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4575,
+      "findings": [],
+      "fingerprint": "ce30e72055d1410b"
     },
     {
       "name": "agent-negotiation-brief",
@@ -5690,9 +6126,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4396,
+      "bytes": 4542,
       "findings": [],
-      "fingerprint": "6dca554a773bfb93"
+      "fingerprint": "307de85b7f1342f6"
     },
     {
       "name": "agent-negotiation-brief",
@@ -5704,9 +6140,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4396,
+      "bytes": 4542,
       "findings": [],
-      "fingerprint": "6dca554a773bfb93"
+      "fingerprint": "307de85b7f1342f6"
     },
     {
       "name": "agent-observability-spec",
@@ -5746,9 +6182,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5608,
+      "bytes": 5688,
       "findings": [],
-      "fingerprint": "5b3fdd6f58bbaa4e"
+      "fingerprint": "67dab62713ce941c"
     },
     {
       "name": "agent-output-review",
@@ -5760,9 +6196,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5608,
+      "bytes": 5688,
       "findings": [],
-      "fingerprint": "5b3fdd6f58bbaa4e"
+      "fingerprint": "67dab62713ce941c"
     },
     {
       "name": "agent-project-file",
@@ -5821,6 +6257,62 @@
       "fingerprint": "2d008f7087ed43c5"
     },
     {
+      "name": "agent-ready-business-page",
+      "path": "plugins/pm-agent-product/skills/agent-ready-business-page",
+      "description": "Write the facts page a small business publishes so AI agents and assistants give customers the right answers about it: opening hours with exceptions, prices, what is and is not offered, booking and ca",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4634,
+      "findings": [],
+      "fingerprint": "86ddd93df5e6923e"
+    },
+    {
+      "name": "agent-ready-business-page",
+      "path": "skills/agent-ready-business-page",
+      "description": "Write the facts page a small business publishes so AI agents and assistants give customers the right answers about it: opening hours with exceptions, prices, what is and is not offered, booking and ca",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4634,
+      "findings": [],
+      "fingerprint": "86ddd93df5e6923e"
+    },
+    {
+      "name": "agent-scheduled-task-spec",
+      "path": "plugins/pm-muse/skills/agent-scheduled-task-spec",
+      "description": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition an",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4538,
+      "findings": [],
+      "fingerprint": "741781df02948b4b"
+    },
+    {
+      "name": "agent-scheduled-task-spec",
+      "path": "skills/agent-scheduled-task-spec",
+      "description": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition an",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4538,
+      "findings": [],
+      "fingerprint": "741781df02948b4b"
+    },
+    {
       "name": "agent-spending-mandate",
       "path": "plugins/pm-agentnative/skills/agent-spending-mandate",
       "description": "Write a spending mandate that lets an AI agent buy things for you within strict limits: what it may buy, from whom, up to how much per purchase and in total, until when, and what needs your yes. Use w",
@@ -5847,6 +6339,174 @@
       "bytes": 4213,
       "findings": [],
       "fingerprint": "ef4927f4e95f684c"
+    },
+    {
+      "name": "agent-store-listing",
+      "path": "plugins/pm-agent-product/skills/agent-store-listing",
+      "description": "Write the listing for an AI agent, connector or skill in an agent directory or app store: the one-line promise, what it does and does not do, every permission it asks for with the reason, what it cost",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4245,
+      "findings": [],
+      "fingerprint": "8234dadb9e65552f"
+    },
+    {
+      "name": "agent-store-listing",
+      "path": "skills/agent-store-listing",
+      "description": "Write the listing for an AI agent, connector or skill in an agent directory or app store: the one-line promise, what it does and does not do, every permission it asks for with the reason, what it cost",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4245,
+      "findings": [],
+      "fingerprint": "8234dadb9e65552f"
+    },
+    {
+      "name": "agent-subscription-audit",
+      "path": "plugins/pm-agent-apps/skills/agent-subscription-audit",
+      "description": "Audit the AI assistant and agent plans you pay for: list each with its price and what you used it for in the last month, find where two plans do the same job, and decide what to keep, downgrade or can",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3524,
+      "findings": [],
+      "fingerprint": "f0f40738fb37dc78"
+    },
+    {
+      "name": "agent-subscription-audit",
+      "path": "skills/agent-subscription-audit",
+      "description": "Audit the AI assistant and agent plans you pay for: list each with its price and what you used it for in the last month, find where two plans do the same job, and decide what to keep, downgrade or can",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3524,
+      "findings": [],
+      "fingerprint": "f0f40738fb37dc78"
+    },
+    {
+      "name": "agent-to-agent-brief",
+      "path": "plugins/pm-agent-apps/skills/agent-to-agent-brief",
+      "description": "Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what it may share about you, what it must get in writing, ",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4863,
+      "findings": [],
+      "fingerprint": "e91fdbba36e664dd"
+    },
+    {
+      "name": "agent-to-agent-brief",
+      "path": "skills/agent-to-agent-brief",
+      "description": "Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what it may share about you, what it must get in writing, ",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4863,
+      "findings": [],
+      "fingerprint": "e91fdbba36e664dd"
+    },
+    {
+      "name": "agent-traffic-metrics",
+      "path": "plugins/pm-agent-product/skills/agent-traffic-metrics",
+      "description": "Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the funnel an agent goes through, the success and harm metrics,",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4346,
+      "findings": [],
+      "fingerprint": "2bd0afa45e39f061"
+    },
+    {
+      "name": "agent-traffic-metrics",
+      "path": "skills/agent-traffic-metrics",
+      "description": "Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the funnel an agent goes through, the success and harm metrics,",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4346,
+      "findings": [],
+      "fingerprint": "2bd0afa45e39f061"
+    },
+    {
+      "name": "agent-usage-budgeter",
+      "path": "plugins/pm-muse/skills/agent-usage-budgeter",
+      "description": "Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down or merge first. Use when asked why do I keep hitting m",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3568,
+      "findings": [],
+      "fingerprint": "21303eb34ede0578"
+    },
+    {
+      "name": "agent-usage-budgeter",
+      "path": "skills/agent-usage-budgeter",
+      "description": "Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down or merge first. Use when asked why do I keep hitting m",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3568,
+      "findings": [],
+      "fingerprint": "21303eb34ede0578"
+    },
+    {
+      "name": "agent-wallet-setup",
+      "path": "plugins/pm-agent-apps/skills/agent-wallet-setup",
+      "description": "Set up the payment method an AI agent may use before it buys anything: which card or token to give it, a cap per purchase and per month, which merchants and categories it covers, when it expires, the ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4309,
+      "findings": [],
+      "fingerprint": "21ea20496d0e1f2e"
+    },
+    {
+      "name": "agent-wallet-setup",
+      "path": "skills/agent-wallet-setup",
+      "description": "Set up the payment method an AI agent may use before it buys anything: which card or token to give it, a cap per purchase and per month, which merchants and categories it covers, when it expires, the ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4309,
+      "findings": [],
+      "fingerprint": "21ea20496d0e1f2e"
     },
     {
       "name": "aging-in-place-assessment",
@@ -6852,9 +7512,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5054,
+      "bytes": 5075,
       "findings": [],
-      "fingerprint": "a86252eb5316a890"
+      "fingerprint": "2e1c5008bf09f903"
     },
     {
       "name": "approval-policy-designer",
@@ -6866,9 +7526,37 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5054,
+      "bytes": 5075,
       "findings": [],
-      "fingerprint": "a86252eb5316a890"
+      "fingerprint": "2e1c5008bf09f903"
+    },
+    {
+      "name": "approval-ux-teardown",
+      "path": "plugins/pm-agent-product/skills/approval-ux-teardown",
+      "description": "Analyse how an AI agent product asks its user for approval before acting: when the prompt appears, what it shows, what the default is, how easy it is to say no, and what happens after. Use when asked ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3850,
+      "findings": [],
+      "fingerprint": "97b047b8686adaaf"
+    },
+    {
+      "name": "approval-ux-teardown",
+      "path": "skills/approval-ux-teardown",
+      "description": "Analyse how an AI agent product asks its user for approval before acting: when the prompt appears, what it shows, what the default is, how easy it is to say no, and what happens after. Use when asked ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3850,
+      "findings": [],
+      "fingerprint": "97b047b8686adaaf"
     },
     {
       "name": "architectural-programme-brief",
@@ -8873,6 +9561,34 @@
       "fingerprint": "57ba4f955990029a"
     },
     {
+      "name": "business-call-brief",
+      "path": "plugins/pm-muse/skills/business-call-brief",
+      "description": "Write the brief an AI agent follows when it phones a business for you: the one objective, the line that says it is an AI calling on your behalf, the facts it may give, what it must not agree to, and w",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4721,
+      "findings": [],
+      "fingerprint": "e4ea1ed808b7bdff"
+    },
+    {
+      "name": "business-call-brief",
+      "path": "skills/business-call-brief",
+      "description": "Write the brief an AI agent follows when it phones a business for you: the one objective, the line that says it is an AI calling on your behalf, the facts it may give, what it must not agree to, and w",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4721,
+      "findings": [],
+      "fingerprint": "e4ea1ed808b7bdff"
+    },
+    {
       "name": "business-idea-validator",
       "path": "plugins/pm-freelance/skills/business-idea-validator",
       "description": "Pressure-test a business or side-hustle idea before you sink money and months into it — find the real demand, the risky assumptions, and the cheapest way to test them. Use when asked to validate my bu",
@@ -8899,6 +9615,34 @@
       "bytes": 4871,
       "findings": [],
       "fingerprint": "c115b7bfb64749f7"
+    },
+    {
+      "name": "byo-agent-policy",
+      "path": "plugins/pm-agent-product/skills/byo-agent-policy",
+      "description": "Write a workplace policy for employees who connect a personal AI agent to work accounts: which agents and plans are allowed, what work data they may read, what they may never do, how access is approve",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4526,
+      "findings": [],
+      "fingerprint": "3cb9be7ed2904c9a"
+    },
+    {
+      "name": "byo-agent-policy",
+      "path": "skills/byo-agent-policy",
+      "description": "Write a workplace policy for employees who connect a personal AI agent to work accounts: which agents and plans are allowed, what work data they may read, what they may never do, how access is approve",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4526,
+      "findings": [],
+      "fingerprint": "3cb9be7ed2904c9a"
     },
     {
       "name": "calendar-defrag",
@@ -9554,9 +10298,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4235,
+      "bytes": 4256,
       "findings": [],
-      "fingerprint": "05ac96d6d906cd29"
+      "fingerprint": "2677e04bf47cce05"
     },
     {
       "name": "cash-watch",
@@ -9568,9 +10312,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4235,
+      "bytes": 4256,
       "findings": [],
-      "fingerprint": "05ac96d6d906cd29"
+      "fingerprint": "2677e04bf47cce05"
     },
     {
       "name": "category-page-brief",
@@ -10869,6 +11613,118 @@
       "fingerprint": "7afe097c4f9caaa2"
     },
     {
+      "name": "cn-agent-errand-brief",
+      "path": "plugins/pm-china-agents/skills/cn-agent-errand-brief",
+      "description": "Use when asked 让AI助理帮我挂号, 让AI帮我订票, 让AI助理帮我办事要交代什么, AI帮我点外卖订酒店要注意什么, 办事类任务怎么交代, or brief an AI assistant in mainland China to carry out an errand such as a hospital registration, train or flight ticket",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3770,
+      "findings": [],
+      "fingerprint": "64e262127bc05921"
+    },
+    {
+      "name": "cn-agent-errand-brief",
+      "path": "skills/cn-agent-errand-brief",
+      "description": "Use when asked 让AI助理帮我挂号, 让AI帮我订票, 让AI助理帮我办事要交代什么, AI帮我点外卖订酒店要注意什么, 办事类任务怎么交代, or brief an AI assistant in mainland China to carry out an errand such as a hospital registration, train or flight ticket",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3770,
+      "findings": [],
+      "fingerprint": "64e262127bc05921"
+    },
+    {
+      "name": "cn-agent-payment-limits",
+      "path": "plugins/pm-china-agents/skills/cn-agent-payment-limits",
+      "description": "Use when asked AI助理能自动付款安全吗, 给AI助理开免密支付要注意什么, 怎么限制AI助理花钱, AI帮我下单怎么设限额, 自动扣款怎么管, or set limits before an AI assistant in mainland China may pay through 微信支付, 支付宝 or a bank card. Produces the choice of ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3612,
+      "findings": [],
+      "fingerprint": "0d099825cc671fc4"
+    },
+    {
+      "name": "cn-agent-payment-limits",
+      "path": "skills/cn-agent-payment-limits",
+      "description": "Use when asked AI助理能自动付款安全吗, 给AI助理开免密支付要注意什么, 怎么限制AI助理花钱, AI帮我下单怎么设限额, 自动扣款怎么管, or set limits before an AI assistant in mainland China may pay through 微信支付, 支付宝 or a bank card. Produces the choice of ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3612,
+      "findings": [],
+      "fingerprint": "0d099825cc671fc4"
+    },
+    {
+      "name": "cn-ai-assistant-setup",
+      "path": "plugins/pm-china-agents/skills/cn-ai-assistant-setup",
+      "description": "Use when asked 个人AI助理怎么设置, 刚开通AI助理先做什么, 要不要给AI助理授权微信和支付, AI助理能看我哪些信息, 帮我定一下AI助理的规矩, or set up a personal AI assistant in mainland China that can act for the user (book, order, pay, send). Produces the",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4072,
+      "findings": [],
+      "fingerprint": "c356bb6ba1fca96e"
+    },
+    {
+      "name": "cn-ai-assistant-setup",
+      "path": "skills/cn-ai-assistant-setup",
+      "description": "Use when asked 个人AI助理怎么设置, 刚开通AI助理先做什么, 要不要给AI助理授权微信和支付, AI助理能看我哪些信息, 帮我定一下AI助理的规矩, or set up a personal AI assistant in mainland China that can act for the user (book, order, pay, send). Produces the",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4072,
+      "findings": [],
+      "fingerprint": "c356bb6ba1fca96e"
+    },
+    {
+      "name": "cn-anthropomorphic-ai-selfcheck",
+      "path": "plugins/pm-china-agents/skills/cn-anthropomorphic-ai-selfcheck",
+      "description": "Use when asked 拟人化互动新规自查, AI陪伴产品合规自查, 我们的智能体要不要下线, 拟人化互动服务管理办法怎么对照, AI角色扮演功能合规清单, or prepare a product team's self-check of an AI companion, character or human-like assistant feature in mainland China",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4354,
+      "findings": [],
+      "fingerprint": "82425eb3e4c2e3ca"
+    },
+    {
+      "name": "cn-anthropomorphic-ai-selfcheck",
+      "path": "skills/cn-anthropomorphic-ai-selfcheck",
+      "description": "Use when asked 拟人化互动新规自查, AI陪伴产品合规自查, 我们的智能体要不要下线, 拟人化互动服务管理办法怎么对照, AI角色扮演功能合规清单, or prepare a product team's self-check of an AI companion, character or human-like assistant feature in mainland China",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4354,
+      "findings": [],
+      "fingerprint": "82425eb3e4c2e3ca"
+    },
+    {
       "name": "cn-campus-recruitment",
       "path": "plugins/pm-china-exams/skills/cn-campus-recruitment",
       "description": "Plan a Chinese campus recruitment season (校招: 秋招 and 春招), including internships that convert to offers (实习转正): the timeline, a target company list, a one-page campus CV, online application answers, wr",
@@ -12143,6 +12999,34 @@
       "fingerprint": "c3ff26815afd989f"
     },
     {
+      "name": "cn-parents-ai-assistant-guide",
+      "path": "plugins/pm-china-agents/skills/cn-parents-ai-assistant-guide",
+      "description": "Use when asked 教爸妈用AI助理, 给父母手机装AI助手要注意什么, 老人用AI会不会被骗, AI换脸拟声诈骗怎么防, 帮爸妈设置AI助理, or help an adult child set up and explain an AI assistant for ageing parents in mainland China. Produces what to switch on",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4425,
+      "findings": [],
+      "fingerprint": "1519632beaee8f75"
+    },
+    {
+      "name": "cn-parents-ai-assistant-guide",
+      "path": "skills/cn-parents-ai-assistant-guide",
+      "description": "Use when asked 教爸妈用AI助理, 给父母手机装AI助手要注意什么, 老人用AI会不会被骗, AI换脸拟声诈骗怎么防, 帮爸妈设置AI助理, or help an adult child set up and explain an AI assistant for ageing parents in mainland China. Produces what to switch on",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4425,
+      "findings": [],
+      "fingerprint": "1519632beaee8f75"
+    },
+    {
       "name": "cn-pipl-pia",
       "path": "plugins/pm-china-compliance/skills/cn-pipl-pia",
       "description": "Use when asked 个人信息保护影响评估怎么做, 写一份 PIA, 处理敏感个人信息要评估吗, 自动化决策评估, PIPL 第五十五条, or assess a processing activity under China's Personal Information Protection Law. Produces a personal information protection ",
@@ -13244,9 +14128,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 16253,
+      "bytes": 16406,
       "findings": [],
-      "fingerprint": "b738ae78583354ba"
+      "fingerprint": "9283d340d7e811b7"
     },
     {
       "name": "cohort-analysis",
@@ -13258,9 +14142,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 14606,
+      "bytes": 14759,
       "findings": [],
-      "fingerprint": "c49fa66906acad3b"
+      "fingerprint": "26c0670905b41911"
     },
     {
       "name": "cohort-analysis",
@@ -13272,9 +14156,9 @@
       "tier_name": "read",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 31951,
+      "bytes": 33062,
       "findings": [],
-      "fingerprint": "719f030e0bdf3245"
+      "fingerprint": "60c3c82756ceb750"
     },
     {
       "name": "cohort-analysis",
@@ -13286,9 +14170,9 @@
       "tier_name": "read",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 31951,
+      "bytes": 33062,
       "findings": [],
-      "fingerprint": "719f030e0bdf3245"
+      "fingerprint": "60c3c82756ceb750"
     },
     {
       "name": "cohort-curve-model",
@@ -13902,9 +14786,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4601,
+      "bytes": 4622,
       "findings": [],
-      "fingerprint": "39521e4eec8c0630"
+      "fingerprint": "9d499cca4a15d83e"
     },
     {
       "name": "competitive-intelligence-monitor",
@@ -13916,9 +14800,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4601,
+      "bytes": 4622,
       "findings": [],
-      "fingerprint": "39521e4eec8c0630"
+      "fingerprint": "9d499cca4a15d83e"
     },
     {
       "name": "competitive-intelligence-monitor",
@@ -13930,9 +14814,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4601,
+      "bytes": 4622,
       "findings": [],
-      "fingerprint": "39521e4eec8c0630"
+      "fingerprint": "9d499cca4a15d83e"
     },
     {
       "name": "competitive-scan-lite",
@@ -14395,6 +15279,34 @@
       "bytes": 3618,
       "findings": [],
       "fingerprint": "18cc98df9ef5665f"
+    },
+    {
+      "name": "content-pillar-audit",
+      "path": "plugins/pm-creator/skills/content-pillar-audit",
+      "description": "Audit a creator's or brand's content pillars against what was actually posted and what performed: which pillars are fed, starved, or dead, which posts belong to no pillar, and whether to merge, cut or",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3534,
+      "findings": [],
+      "fingerprint": "4314bb72bc974f39"
+    },
+    {
+      "name": "content-pillar-audit",
+      "path": "skills/content-pillar-audit",
+      "description": "Audit a creator's or brand's content pillars against what was actually posted and what performed: which pillars are fed, starved, or dead, which posts belong to no pillar, and whether to merge, cut or",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3534,
+      "findings": [],
+      "fingerprint": "4314bb72bc974f39"
     },
     {
       "name": "content-repurposer",
@@ -15265,6 +16177,34 @@
       "fingerprint": "7c3a41c272e57a43"
     },
     {
+      "name": "creator-weekly-review",
+      "path": "plugins/pm-creator/skills/creator-weekly-review",
+      "description": "Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat, what to stop, and three posts to make next week. Use wh",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3786,
+      "findings": [],
+      "fingerprint": "f88d176092cdc852"
+    },
+    {
+      "name": "creator-weekly-review",
+      "path": "skills/creator-weekly-review",
+      "description": "Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat, what to stop, and three posts to make next week. Use wh",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3786,
+      "findings": [],
+      "fingerprint": "f88d176092cdc852"
+    },
+    {
       "name": "credential-recognition",
       "path": "plugins/pm-newcomer/skills/credential-recognition",
       "description": "Get foreign qualifications, degrees, or professional licenses recognised in a new country — figure out whether recognition is even needed, which body assesses it, what evidence they want, and the brid",
@@ -15358,9 +16298,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3600,
+      "bytes": 3620,
       "findings": [],
-      "fingerprint": "1a569e7f2baa05d3"
+      "fingerprint": "70e43f93df95860b"
     },
     {
       "name": "crm-hygiene-sweep",
@@ -15372,9 +16312,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3600,
+      "bytes": 3620,
       "findings": [],
-      "fingerprint": "1a569e7f2baa05d3"
+      "fingerprint": "70e43f93df95860b"
     },
     {
       "name": "crop-insurance-claim",
@@ -16366,9 +17306,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 17536,
+      "bytes": 18076,
       "findings": [],
-      "fingerprint": "0e6ad1b627dbd532"
+      "fingerprint": "5ef1c188ac4d6c5e"
     },
     {
       "name": "database-migration-plan",
@@ -16380,9 +17320,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 17536,
+      "bytes": 18076,
       "findings": [],
-      "fingerprint": "0e6ad1b627dbd532"
+      "fingerprint": "5ef1c188ac4d6c5e"
     },
     {
       "name": "database-schema-design",
@@ -17458,9 +18398,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4610,
+      "bytes": 4631,
       "findings": [],
-      "fingerprint": "7efffd2c87aa0a05"
+      "fingerprint": "438ee98188b94221"
     },
     {
       "name": "delta-briefing",
@@ -17472,9 +18412,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4610,
+      "bytes": 4631,
       "findings": [],
-      "fingerprint": "7efffd2c87aa0a05"
+      "fingerprint": "438ee98188b94221"
     },
     {
       "name": "demand-forecast-review",
@@ -19474,9 +20414,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3218,
+      "bytes": 3239,
       "findings": [],
-      "fingerprint": "1631620e8c1a6602"
+      "fingerprint": "59c500cf80c1297d"
     },
     {
       "name": "end-of-day-report",
@@ -19488,9 +20428,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3218,
+      "bytes": 3239,
       "findings": [],
-      "fingerprint": "1631620e8c1a6602"
+      "fingerprint": "59c500cf80c1297d"
     },
     {
       "name": "end-of-life-wishes-conversation",
@@ -21369,6 +22309,34 @@
       "fingerprint": "b6502f989fa59d08"
     },
     {
+      "name": "family-agent-rules",
+      "path": "plugins/pm-agent-apps/skills/family-agent-rules",
+      "description": "Set the rules for a child's or teenager's use of an AI agent that can act, not only chat: what it may do for them by age, what it may never do (buy, share location, message strangers, give advice on h",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4561,
+      "findings": [],
+      "fingerprint": "ba53ea3cb2106b5e"
+    },
+    {
+      "name": "family-agent-rules",
+      "path": "skills/family-agent-rules",
+      "description": "Set the rules for a child's or teenager's use of an AI agent that can act, not only chat: what it may do for them by age, what it may never do (buy, share location, message strangers, give advice on h",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4561,
+      "findings": [],
+      "fingerprint": "ba53ea3cb2106b5e"
+    },
+    {
       "name": "family-cookbook-archivist",
       "path": "plugins/pm-family/skills/family-cookbook-archivist",
       "description": "Rescue the recipes that exist only in someone's hands — the interview that converts a handful of this and cook until it looks right into measurements, the cook-along session that captures what paper c",
@@ -22792,9 +23760,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4456,
+      "bytes": 4476,
       "findings": [],
-      "fingerprint": "02e89dd3514728b3"
+      "fingerprint": "bc4a99da697c4059"
     },
     {
       "name": "followup-sweep",
@@ -22806,9 +23774,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4456,
+      "bytes": 4476,
       "findings": [],
-      "fingerprint": "02e89dd3514728b3"
+      "fingerprint": "bc4a99da697c4059"
     },
     {
       "name": "form-explainer",
@@ -25037,6 +26005,34 @@
       "fingerprint": "35d1b503560b041b"
     },
     {
+      "name": "human-in-loop-disclosure-check",
+      "path": "plugins/pm-agent-product/skills/human-in-loop-disclosure-check",
+      "description": "Check whether users are told when a person, not the AI, reads, reviews or completes part of their task: human reviewers, contractors finishing what the agent could not, support staff reading transcrip",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4050,
+      "findings": [],
+      "fingerprint": "f99dd2ecf884ab33"
+    },
+    {
+      "name": "human-in-loop-disclosure-check",
+      "path": "skills/human-in-loop-disclosure-check",
+      "description": "Check whether users are told when a person, not the AI, reads, reviews or completes part of their task: human reviewers, contractors finishing what the agent could not, support staff reading transcrip",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4050,
+      "findings": [],
+      "fingerprint": "f99dd2ecf884ab33"
+    },
+    {
       "name": "human-in-the-loop-design",
       "path": "plugins/pm-agentnative/skills/human-in-the-loop-design",
       "description": "Design the human approval surface for an agent system — which actions gate, how approvals batch without becoming rubber stamps, and what the audit trail must hold. Use when asked to add human oversigh",
@@ -25606,9 +26602,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5011,
+      "bytes": 5031,
       "findings": [],
-      "fingerprint": "784ea2dde8394fb8"
+      "fingerprint": "9a18a63336a7d8fc"
     },
     {
       "name": "inbox-triage-live",
@@ -25620,9 +26616,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5011,
+      "bytes": 5031,
       "findings": [],
-      "fingerprint": "784ea2dde8394fb8"
+      "fingerprint": "9a18a63336a7d8fc"
     },
     {
       "name": "inbox-unsubscribe-purge",
@@ -25975,6 +26971,34 @@
       "fingerprint": "dc0cda6602805398"
     },
     {
+      "name": "instagram-insights-verifier",
+      "path": "plugins/pm-creator/skills/instagram-insights-verifier",
+      "description": "Check the numbers an agent or assistant reports about your Instagram account against what Insights itself shows, before you act on them: same date range, same metric definition, same set of posts. Use",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3931,
+      "findings": [],
+      "fingerprint": "be6f69b0002a7a33"
+    },
+    {
+      "name": "instagram-insights-verifier",
+      "path": "skills/instagram-insights-verifier",
+      "description": "Check the numbers an agent or assistant reports about your Instagram account against what Insights itself shows, before you act on them: same date range, same metric definition, same set of posts. Use",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3931,
+      "findings": [],
+      "fingerprint": "be6f69b0002a7a33"
+    },
+    {
       "name": "insurance-claim",
       "path": "plugins/pm-lifeadmin/skills/insurance-claim",
       "description": "Write a clear insurance claim letter or appeal that supports a payout. Use when asked to write an insurance claim, file a claim letter, document a loss for insurance, or appeal a denied claim. Produce",
@@ -26124,9 +27148,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3814,
+      "bytes": 3835,
       "findings": [],
-      "fingerprint": "fd9d2e10e70dffa6"
+      "fingerprint": "f0073f5df494a2af"
     },
     {
       "name": "interrupt-rules",
@@ -26138,9 +27162,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3814,
+      "bytes": 3835,
       "findings": [],
-      "fingerprint": "fd9d2e10e70dffa6"
+      "fingerprint": "f0073f5df494a2af"
     },
     {
       "name": "interview-me",
@@ -26316,13 +27340,13 @@
       "description": "Turn a pile of interview notes into findings that survive scrutiny — the code-then-theme pass, the counting discipline (how many actually said it), the quote selection that illustrates instead of cher",
       "grade": "A",
       "score": 100,
-      "tier": 0,
-      "tier_name": "text",
+      "tier": 1,
+      "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5772,
+      "bytes": 6064,
       "findings": [],
-      "fingerprint": "117a339e3c156775"
+      "fingerprint": "dc411754641474a0"
     },
     {
       "name": "interview-synthesis",
@@ -26330,13 +27354,13 @@
       "description": "Turn a pile of interview notes into findings that survive scrutiny — the code-then-theme pass, the counting discipline (how many actually said it), the quote selection that illustrates instead of cher",
       "grade": "A",
       "score": 100,
-      "tier": 0,
-      "tier_name": "text",
+      "tier": 1,
+      "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5772,
+      "bytes": 6064,
       "findings": [],
-      "fingerprint": "117a339e3c156775"
+      "fingerprint": "dc411754641474a0"
     },
     {
       "name": "inventory-policy",
@@ -27762,9 +28786,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5405,
+      "bytes": 5425,
       "findings": [],
-      "fingerprint": "349f6784ebb4982e"
+      "fingerprint": "612762357b39fbd1"
     },
     {
       "name": "late-invoice-chaser",
@@ -27776,9 +28800,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5405,
+      "bytes": 5425,
       "findings": [],
-      "fingerprint": "349f6784ebb4982e"
+      "fingerprint": "612762357b39fbd1"
     },
     {
       "name": "late-invoice-escalation",
@@ -28649,6 +29673,62 @@
       "fingerprint": "16626eeb3d36a260"
     },
     {
+      "name": "live-page-teardown",
+      "path": "plugins/pm-muse/skills/live-page-teardown",
+      "description": "Tear down the web page you are looking at, for an assistant running in a browser side panel or with the page pasted in: a pricing page, an onboarding screen, a signup form or a landing page, judged on",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3935,
+      "findings": [],
+      "fingerprint": "09a927e0e4975ee2"
+    },
+    {
+      "name": "live-page-teardown",
+      "path": "skills/live-page-teardown",
+      "description": "Tear down the web page you are looking at, for an assistant running in a browser side panel or with the page pasted in: a pricing page, an onboarding screen, a signup form or a landing page, judged on",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3935,
+      "findings": [],
+      "fingerprint": "09a927e0e4975ee2"
+    },
+    {
+      "name": "live-translate-brief",
+      "path": "plugins/pm-agent-apps/skills/live-translate-brief",
+      "description": "Prepare a call or meeting that will run through live AI translation: the names, numbers and terms that must come through exactly, what must be confirmed by repeating back, what should not be left to a",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4434,
+      "findings": [],
+      "fingerprint": "cfacaaf60569547d"
+    },
+    {
+      "name": "live-translate-brief",
+      "path": "skills/live-translate-brief",
+      "description": "Prepare a call or meeting that will run through live AI translation: the names, numbers and terms that must come through exactly, what must be confirmed by repeating back, what should not be left to a",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4434,
+      "findings": [],
+      "fingerprint": "cfacaaf60569547d"
+    },
+    {
       "name": "livestream-sales-script",
       "path": "plugins/pm-zh-content/skills/livestream-sales-script",
       "description": "Plan and script a live-commerce session (直播带货): the run of show, the script for each product segment, interaction prompts, offer timing, and a compliance check of every claim and price statement. Use ",
@@ -28999,6 +30079,34 @@
       "fingerprint": "c208177e771711d0"
     },
     {
+      "name": "long-task-handoff",
+      "path": "plugins/pm-agent-apps/skills/long-task-handoff",
+      "description": "Hand a long task to an autonomous AI agent that will work for hours without you: the goal, what done looks like, the budget in time and money, checkpoints where it must stop and report, what it may no",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4178,
+      "findings": [],
+      "fingerprint": "470638a1478ce508"
+    },
+    {
+      "name": "long-task-handoff",
+      "path": "skills/long-task-handoff",
+      "description": "Hand a long task to an autonomous AI agent that will work for hours without you: the goal, what done looks like, the budget in time and money, checkpoints where it must stop and report, what it may no",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4178,
+      "findings": [],
+      "fingerprint": "470638a1478ce508"
+    },
+    {
       "name": "long-term-care-options",
       "path": "plugins/pm-caregiving/skills/long-term-care-options",
       "description": "Understand the long-term care options for an older or ill loved one — from in-home care to assisted living to nursing care. Use when asked what are the care options for my parent, in-home care vs assi",
@@ -29291,6 +30399,34 @@
       "bytes": 3805,
       "findings": [],
       "fingerprint": "f11486c71740f013"
+    },
+    {
+      "name": "market-rollout-gate",
+      "path": "plugins/pm-agent-product/skills/market-rollout-gate",
+      "description": "A per-country readiness check before expanding an AI agent product to a new market: regulation and who must be asked, partners, language, payments, support, and what to switch off at launch. Use when ",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4141,
+      "findings": [],
+      "fingerprint": "c3f6d07fa5b405a8"
+    },
+    {
+      "name": "market-rollout-gate",
+      "path": "skills/market-rollout-gate",
+      "description": "A per-country readiness check before expanding an AI agent product to a new market: regulation and who must be asked, partners, language, payments, support, and what to switch off at launch. Use when ",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4141,
+      "findings": [],
+      "fingerprint": "c3f6d07fa5b405a8"
     },
     {
       "name": "market-stall-pricing",
@@ -30800,9 +31936,9 @@
       "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3923,
+      "bytes": 3944,
       "findings": [],
-      "fingerprint": "845372306c52aca9"
+      "fingerprint": "c38149a6e5b3b593"
     },
     {
       "name": "morning-brief-designer",
@@ -30814,9 +31950,9 @@
       "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3923,
+      "bytes": 3944,
       "findings": [],
-      "fingerprint": "845372306c52aca9"
+      "fingerprint": "c38149a6e5b3b593"
     },
     {
       "name": "morning-intelligence",
@@ -30954,9 +32090,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4695,
+      "bytes": 5206,
       "findings": [],
-      "fingerprint": "f794f662834f65dd"
+      "fingerprint": "7fdd687482491f5e"
     },
     {
       "name": "multi-source-signal-synthesiser",
@@ -30968,9 +32104,37 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4695,
+      "bytes": 5206,
       "findings": [],
-      "fingerprint": "f794f662834f65dd"
+      "fingerprint": "7fdd687482491f5e"
+    },
+    {
+      "name": "muse-connector-brief",
+      "path": "plugins/pm-muse/skills/muse-connector-brief",
+      "description": "Plan your product's connector for a consumer agent platform, written for Meta Muse connectors: the three jobs users will ask for, every tool classed as read, act or never, the auth and data answers a ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5208,
+      "findings": [],
+      "fingerprint": "d172bbd4535fed14"
+    },
+    {
+      "name": "muse-connector-brief",
+      "path": "skills/muse-connector-brief",
+      "description": "Plan your product's connector for a consumer agent platform, written for Meta Muse connectors: the three jobs users will ask for, every tool classed as read, act or never, the auth and data answers a ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5208,
+      "findings": [],
+      "fingerprint": "d172bbd4535fed14"
     },
     {
       "name": "mx-declaracion-anual-prep",
@@ -32681,6 +33845,34 @@
       "fingerprint": "b85328a436167fdd"
     },
     {
+      "name": "parallel-agent-brief",
+      "path": "plugins/pm-agent-apps/skills/parallel-agent-brief",
+      "description": "Brief a job that will run on several AI agents at once, such as a product that runs many agents on different models side by side: decide whether to divide the work or to have agents answer the same qu",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4774,
+      "findings": [],
+      "fingerprint": "8521f9ef3d43eca7"
+    },
+    {
+      "name": "parallel-agent-brief",
+      "path": "skills/parallel-agent-brief",
+      "description": "Brief a job that will run on several AI agents at once, such as a product that runs many agents on different models side by side: decide whether to divide the work or to have agents answer the same qu",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4774,
+      "findings": [],
+      "fingerprint": "8521f9ef3d43eca7"
+    },
+    {
       "name": "parent-communication",
       "path": "plugins/pm-education/skills/parent-communication",
       "description": "Draft clear, warm, professional messages to parents or guardians — progress notes, concerns, positive news, behaviour issues, or meeting requests. Use when asked to email a parent, write home about a ",
@@ -32970,9 +34162,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3873,
+      "bytes": 3894,
       "findings": [],
-      "fingerprint": "663da1ccf0542059"
+      "fingerprint": "91c4982569c9738e"
     },
     {
       "name": "payroll-eve-check",
@@ -32984,9 +34176,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3873,
+      "bytes": 3894,
       "findings": [],
-      "fingerprint": "663da1ccf0542059"
+      "fingerprint": "91c4982569c9738e"
     },
     {
       "name": "paywall-optimization",
@@ -34594,9 +35786,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3897,
+      "bytes": 3918,
       "findings": [],
-      "fingerprint": "fb8e252e400c39d8"
+      "fingerprint": "1bdc510546f49e1b"
     },
     {
       "name": "prepare-for-duet",
@@ -34608,9 +35800,37 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3897,
+      "bytes": 3918,
       "findings": [],
-      "fingerprint": "fb8e252e400c39d8"
+      "fingerprint": "1bdc510546f49e1b"
+    },
+    {
+      "name": "prepare-for-muse",
+      "path": "plugins/pm-muse/skills/prepare-for-muse",
+      "description": "A readiness audit before you hand accounts to an agent that acts and buys, written for Meta Muse: which connectors get read only and which may act, what is linked without your asking, where it can spe",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5300,
+      "findings": [],
+      "fingerprint": "79e736db5bc98fac"
+    },
+    {
+      "name": "prepare-for-muse",
+      "path": "skills/prepare-for-muse",
+      "description": "A readiness audit before you hand accounts to an agent that acts and buys, written for Meta Muse: which connectors get read only and which may act, what is linked without your asking, where it can spe",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5300,
+      "findings": [],
+      "fingerprint": "79e736db5bc98fac"
     },
     {
       "name": "prescription-cost-navigator",
@@ -36081,6 +37301,34 @@
       "bytes": 5574,
       "findings": [],
       "fingerprint": "89f8d24591b652cf"
+    },
+    {
+      "name": "purchase-approval-check",
+      "path": "plugins/pm-muse/skills/purchase-approval-check",
+      "description": "The gate before an agent pays for anything on your behalf: one card showing merchant, item, total with every fee, payment method, whether it repeats, and the refund terms, so agreeing that an item loo",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5004,
+      "findings": [],
+      "fingerprint": "87f9e4ffa69644c2"
+    },
+    {
+      "name": "purchase-approval-check",
+      "path": "skills/purchase-approval-check",
+      "description": "The gate before an agent pays for anything on your behalf: one card showing merchant, item, total with every fee, payment method, whether it repeats, and the refund terms, so agreeing that an item loo",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5004,
+      "findings": [],
+      "fingerprint": "87f9e4ffa69644c2"
     },
     {
       "name": "purchase-justification",
@@ -39647,6 +40895,34 @@
       "fingerprint": "d4c3eea146e5ed5d"
     },
     {
+      "name": "save-worthiness-scorer",
+      "path": "plugins/pm-creator/skills/save-worthiness-scorer",
+      "description": "Score a post, caption or article on whether a reader, or a reader's AI agent, could act on it: explicit steps, quantities, names, links, and a clear result. Use when asked is this post save-worthy, sc",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3301,
+      "findings": [],
+      "fingerprint": "12d7ed112fa1e34f"
+    },
+    {
+      "name": "save-worthiness-scorer",
+      "path": "skills/save-worthiness-scorer",
+      "description": "Score a post, caption or article on whether a reader, or a reader's AI agent, could act on it: explicit steps, quantities, names, links, and a clear result. Use when asked is this post save-worthy, sc",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3301,
+      "findings": [],
+      "fingerprint": "12d7ed112fa1e34f"
+    },
+    {
       "name": "savings-goal-plan",
       "path": "plugins/pm-money/skills/savings-goal-plan",
       "description": "Turn a savings goal into a month-by-month funding plan. Use when asked to save for something (emergency fund, house deposit, trip, big purchase), or to figure out how much to set aside each month. Pro",
@@ -40412,9 +41688,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3971,
+      "bytes": 3991,
       "findings": [],
-      "fingerprint": "bfeac98863b6afd4"
+      "fingerprint": "38155c5c6721a9e8"
     },
     {
       "name": "send-approval-check",
@@ -40426,9 +41702,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3971,
+      "bytes": 3991,
       "findings": [],
-      "fingerprint": "bfeac98863b6afd4"
+      "fingerprint": "38155c5c6721a9e8"
     },
     {
       "name": "sensory-audit",
@@ -40686,9 +41962,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5465,
+      "bytes": 5486,
       "findings": [],
-      "fingerprint": "792fb90c7f4e2be0"
+      "fingerprint": "e8d48f16c190c60b"
     },
     {
       "name": "shared-agent-charter",
@@ -40700,9 +41976,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5465,
+      "bytes": 5486,
       "findings": [],
-      "fingerprint": "792fb90c7f4e2be0"
+      "fingerprint": "e8d48f16c190c60b"
     },
     {
       "name": "shared-drive-cleanup",
@@ -40731,6 +42007,34 @@
       "bytes": 5387,
       "findings": [],
       "fingerprint": "c5511dffed573aa2"
+    },
+    {
+      "name": "shared-household-agent-rules",
+      "path": "plugins/pm-agent-apps/skills/shared-household-agent-rules",
+      "description": "Agree the rules when two or more people in a household each have an AI agent, or share one, that touches the same calendar, inbox, shopping account or card: who may book and buy what, whose approval c",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4336,
+      "findings": [],
+      "fingerprint": "e27646ca4a51cf9d"
+    },
+    {
+      "name": "shared-household-agent-rules",
+      "path": "skills/shared-household-agent-rules",
+      "description": "Agree the rules when two or more people in a household each have an AI agent, or share one, that touches the same calendar, inbox, shopping account or card: who may book and buy what, whose approval c",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4336,
+      "findings": [],
+      "fingerprint": "e27646ca4a51cf9d"
     },
     {
       "name": "shift-schedule-builder",
@@ -41064,9 +42368,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3637,
+      "bytes": 3658,
       "findings": [],
-      "fingerprint": "b7143e728027c030"
+      "fingerprint": "b51b7211110b2f5a"
     },
     {
       "name": "signature-pipeline-watch",
@@ -41078,9 +42382,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3637,
+      "bytes": 3658,
       "findings": [],
-      "fingerprint": "b7143e728027c030"
+      "fingerprint": "b51b7211110b2f5a"
     },
     {
       "name": "singapore-cpf-explainer",
@@ -41784,9 +43088,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 12255,
+      "bytes": 12254,
       "findings": [],
-      "fingerprint": "a3e07b3da86883ca"
+      "fingerprint": "8309a7ed85553674"
     },
     {
       "name": "slo-error-budget",
@@ -41798,9 +43102,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 12255,
+      "bytes": 12254,
       "findings": [],
-      "fingerprint": "a3e07b3da86883ca"
+      "fingerprint": "8309a7ed85553674"
     },
     {
       "name": "small-claims-prep",
@@ -41910,9 +43214,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 15124,
+      "bytes": 15204,
       "findings": [],
-      "fingerprint": "e226060ecb404ff7"
+      "fingerprint": "c879b0d7b62d7eff"
     },
     {
       "name": "social-ad-campaign",
@@ -41924,9 +43228,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 15124,
+      "bytes": 15204,
       "findings": [],
-      "fingerprint": "e226060ecb404ff7"
+      "fingerprint": "c879b0d7b62d7eff"
     },
     {
       "name": "social-media-audit",
@@ -42375,6 +43679,34 @@
       "bytes": 4920,
       "findings": [],
       "fingerprint": "62ae1c1fe49df85a"
+    },
+    {
+      "name": "spoken-brief",
+      "path": "plugins/pm-muse/skills/spoken-brief",
+      "description": "Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and an optional two-voice audio script for a longer listen.",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4112,
+      "findings": [],
+      "fingerprint": "7702933c48550576"
+    },
+    {
+      "name": "spoken-brief",
+      "path": "skills/spoken-brief",
+      "description": "Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and an optional two-voice audio script for a longer listen.",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4112,
+      "findings": [],
+      "fingerprint": "7702933c48550576"
     },
     {
       "name": "sponsor-read-script",
@@ -43072,9 +44404,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5464,
+      "bytes": 5485,
       "findings": [],
-      "fingerprint": "ab6395c2d4d8428d"
+      "fingerprint": "202fe4bbec8684a2"
     },
     {
       "name": "standing-orders",
@@ -43086,9 +44418,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5464,
+      "bytes": 5485,
       "findings": [],
-      "fingerprint": "ab6395c2d4d8428d"
+      "fingerprint": "202fe4bbec8684a2"
     },
     {
       "name": "stargazing-tonight",
@@ -43408,9 +44740,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3753,
+      "bytes": 3774,
       "findings": [],
-      "fingerprint": "04da48501b5e2baa"
+      "fingerprint": "a4b2bf33943fad6e"
     },
     {
       "name": "store-watch",
@@ -43422,9 +44754,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3753,
+      "bytes": 3774,
       "findings": [],
-      "fingerprint": "04da48501b5e2baa"
+      "fingerprint": "a4b2bf33943fad6e"
     },
     {
       "name": "story-pitch",
@@ -43744,9 +45076,9 @@
       "tier_name": "exec",
       "file_count": 2,
       "unscanned_files": 0,
-      "bytes": 8337,
+      "bytes": 8461,
       "findings": [],
-      "fingerprint": "4a76b6d274fbdaad"
+      "fingerprint": "ab2756aa6ac10f6e"
     },
     {
       "name": "subscription-audit",
@@ -43758,9 +45090,9 @@
       "tier_name": "exec",
       "file_count": 2,
       "unscanned_files": 0,
-      "bytes": 8337,
+      "bytes": 8461,
       "findings": [],
-      "fingerprint": "4a76b6d274fbdaad"
+      "fingerprint": "ab2756aa6ac10f6e"
     },
     {
       "name": "subscription-auditor",
@@ -45037,6 +46369,34 @@
       "fingerprint": "7a1f482becc10fe7"
     },
     {
+      "name": "text-agent-setup",
+      "path": "plugins/pm-agent-apps/skills/text-agent-setup",
+      "description": "Set up an AI agent that lives in a text thread, such as one you message over iMessage, SMS or WhatsApp, before you connect any account to it: the first message that sets its limits, what it may read, ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4263,
+      "findings": [],
+      "fingerprint": "d3f0eacf342394b1"
+    },
+    {
+      "name": "text-agent-setup",
+      "path": "skills/text-agent-setup",
+      "description": "Set up an AI agent that lives in a text thread, such as one you message over iMessage, SMS or WhatsApp, before you connect any account to it: the first message that sets its limits, what it may read, ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4263,
+      "findings": [],
+      "fingerprint": "d3f0eacf342394b1"
+    },
+    {
       "name": "the-2-minute-launch",
       "path": "plugins/pm-focus/skills/the-2-minute-launch",
       "description": "Break the paralysis on the thing you keep not starting with a 2-minute launch sequence — a countdown into motion before the resistance can win. Use when asked I keep putting this off, help me finally ",
@@ -46031,6 +47391,34 @@
       "fingerprint": "3424542c39f87d85"
     },
     {
+      "name": "third-party-consent-check",
+      "path": "plugins/pm-muse/skills/third-party-consent-check",
+      "description": "The check before an agent shares someone else's details: an address, phone number, email, date of birth, photo or diary entry belonging to a person who is not you. One card showing whose detail, what ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4393,
+      "findings": [],
+      "fingerprint": "d9ca631a3520d33f"
+    },
+    {
+      "name": "third-party-consent-check",
+      "path": "skills/third-party-consent-check",
+      "description": "The check before an agent shares someone else's details: an address, phone number, email, date of birth, photo or diary entry belonging to a person who is not you. One card showing whose detail, what ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4393,
+      "findings": [],
+      "fingerprint": "d9ca631a3520d33f"
+    },
+    {
       "name": "thread-to-decision",
       "path": "plugins/pm-cowork/skills/thread-to-decision",
       "description": "Land a sprawling chat thread on an actual decision — the summarize-and-fork move (positions restated, the question isolated), the decider-and-deadline injection, and the recorded close that ends the f",
@@ -46899,6 +48287,34 @@
       "fingerprint": "c8a83539243b305b"
     },
     {
+      "name": "usage-meter-design",
+      "path": "plugins/pm-agent-product/skills/usage-meter-design",
+      "description": "Design the usage meter and limits for a consumer AI agent product: what a unit is in words a user understands, the free allowance, what happens at the limit, whether a card is asked for up front, the ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4147,
+      "findings": [],
+      "fingerprint": "abe91ffda4d31d13"
+    },
+    {
+      "name": "usage-meter-design",
+      "path": "skills/usage-meter-design",
+      "description": "Design the usage meter and limits for a consumer AI agent product: what a unit is in words a user understands, the free allowance, what happens at the limit, whether a card is asked for up front, the ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4147,
+      "findings": [],
+      "fingerprint": "abe91ffda4d31d13"
+    },
+    {
       "name": "used-car-decoder",
       "path": "skills/used-car-decoder",
       "description": "Decode a used-car listing before you drive an hour to see it — what the seller's phrasing is hiding, the history-check items that matter, a test-drive and inspection checklist ordered by cost-of-miss,",
@@ -46950,9 +48366,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 18184,
+      "bytes": 19109,
       "findings": [],
-      "fingerprint": "490e413c2613ca44"
+      "fingerprint": "ff8403ebeeab2f6a"
     },
     {
       "name": "user-interview-synthesis",
@@ -46964,9 +48380,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 18184,
+      "bytes": 19109,
       "findings": [],
-      "fingerprint": "490e413c2613ca44"
+      "fingerprint": "ff8403ebeeab2f6a"
     },
     {
       "name": "user-interview-synthesis",
@@ -46992,9 +48408,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 18184,
+      "bytes": 19109,
       "findings": [],
-      "fingerprint": "490e413c2613ca44"
+      "fingerprint": "ff8403ebeeab2f6a"
     },
     {
       "name": "user-journey-map",
@@ -47062,9 +48478,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 27713,
+      "bytes": 28224,
       "findings": [],
-      "fingerprint": "87acb090f1e85002"
+      "fingerprint": "82d284a3e6d733c4"
     },
     {
       "name": "user-research-synthesis",
@@ -47118,9 +48534,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 27713,
+      "bytes": 28224,
       "findings": [],
-      "fingerprint": "87acb090f1e85002"
+      "fingerprint": "82d284a3e6d733c4"
     },
     {
       "name": "user-story-writer",
@@ -47681,6 +49097,62 @@
       "bytes": 11336,
       "findings": [],
       "fingerprint": "0e92a9852c9212b3"
+    },
+    {
+      "name": "vibe-app-launch-audit",
+      "path": "plugins/pm-agent-apps/skills/vibe-app-launch-audit",
+      "description": "Audit an app built with a prompt-to-app tool before you share the link: who can read whose data, whether secret keys are in the page, sign-in and password reset, what an anonymous visitor can do, cost",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4364,
+      "findings": [],
+      "fingerprint": "f2f22e6fede38aa6"
+    },
+    {
+      "name": "vibe-app-launch-audit",
+      "path": "skills/vibe-app-launch-audit",
+      "description": "Audit an app built with a prompt-to-app tool before you share the link: who can read whose data, whether secret keys are in the page, sign-in and password reset, what an anonymous visitor can do, cost",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4364,
+      "findings": [],
+      "fingerprint": "f2f22e6fede38aa6"
+    },
+    {
+      "name": "vibe-app-prd",
+      "path": "plugins/pm-agent-apps/skills/vibe-app-prd",
+      "description": "Write the brief you give a prompt-to-app builder, such as a tool that turns a description into a working web app, so the first prompt carries what the app is for, who uses it, the data it holds, the t",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3979,
+      "findings": [],
+      "fingerprint": "0579fbfc0999b205"
+    },
+    {
+      "name": "vibe-app-prd",
+      "path": "skills/vibe-app-prd",
+      "description": "Write the brief you give a prompt-to-app builder, such as a tool that turns a description into a working web app, so the first prompt carries what the app is for, who uses it, the data it holds, the t",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3979,
+      "findings": [],
+      "fingerprint": "0579fbfc0999b205"
     },
     {
       "name": "video-release-plan",
@@ -48276,13 +49748,13 @@
       "description": "Roll a week of daily reports and agent activity into one honest weekly summary: trajectory against goals, what shipped with proof, the recurring blocker, and what to change next week. Use when asked f",
       "grade": "A",
       "score": 100,
-      "tier": 0,
-      "tier_name": "text",
+      "tier": 1,
+      "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3329,
+      "bytes": 3350,
       "findings": [],
-      "fingerprint": "14d60d2cc0a4d921"
+      "fingerprint": "6912f72793be78e0"
     },
     {
       "name": "weekly-rollup",
@@ -48290,13 +49762,13 @@
       "description": "Roll a week of daily reports and agent activity into one honest weekly summary: trajectory against goals, what shipped with proof, the recurring blocker, and what to change next week. Use when asked f",
       "grade": "A",
       "score": 100,
-      "tier": 0,
-      "tier_name": "text",
+      "tier": 1,
+      "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3329,
+      "bytes": 3350,
       "findings": [],
-      "fingerprint": "14d60d2cc0a4d921"
+      "fingerprint": "6912f72793be78e0"
     },
     {
       "name": "weekly-unstuck",
