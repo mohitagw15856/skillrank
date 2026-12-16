@@ -2,7 +2,7 @@
   "slug": "obra-superpowers",
   "name": "obra/superpowers",
   "url": "https://github.com/obra/superpowers",
-  "scanned_at": "2026-12-08",
+  "scanned_at": "2026-12-16",
   "scanner_version": 1,
   "skill_count": 15,
   "average_score": 97.4,
@@ -17,8 +17,8 @@
   "tiers": {
     "0": 0,
     "1": 0,
-    "2": 4,
-    "3": 11,
+    "2": 3,
+    "3": 12,
     "4": 0
   },
   "by_detector": {
@@ -38,7 +38,7 @@
       "tier_name": "exec",
       "file_count": 8,
       "unscanned_files": 1,
-      "bytes": 79366,
+      "bytes": 85155,
       "findings": [
         {
           "id": "destructive",
@@ -46,7 +46,7 @@
           "declared_severity": "high",
           "context": "plain",
           "file": "scripts/start-server.sh",
-          "line": 155,
+          "line": 183,
           "match": "rm -f \"$PID_FILE\"",
           "evidence": "rm -f \"$PID_FILE\""
         },
@@ -92,7 +92,7 @@
           "rollup": true
         }
       ],
-      "fingerprint": "e2d32558df616c98"
+      "fingerprint": "774bcfcee841a9cd"
     },
     {
       "name": "diagnosing-superpowers",
@@ -104,7 +104,7 @@
       "tier_name": "exec",
       "file_count": 20,
       "unscanned_files": 0,
-      "bytes": 41606,
+      "bytes": 46986,
       "findings": [
         {
           "id": "network-egress",
@@ -122,7 +122,7 @@
           "declared_severity": "medium",
           "context": "fence",
           "file": "references/github-issues.md",
-          "line": 17,
+          "line": 23,
           "match": "curl",
           "evidence": "curl -s -H \"Accept: application/vnd.github+json\" \\"
         },
@@ -132,12 +132,12 @@
           "declared_severity": "medium",
           "context": "plain",
           "file": "references/github-issues.md",
-          "line": 22,
+          "line": 28,
           "match": "curl",
           "evidence": "Without curl, hand over `https://github.com/obra/superpowers/issues?q=<terms>`."
         }
       ],
-      "fingerprint": "191579eed93017c8"
+      "fingerprint": "f5c060db352eeda8"
     },
     {
       "name": "subagent-driven-development",
@@ -147,9 +147,9 @@
       "score": 92,
       "tier": 3,
       "tier_name": "exec",
-      "file_count": 15,
+      "file_count": 16,
       "unscanned_files": 4,
-      "bytes": 65175,
+      "bytes": 77568,
       "findings": [
         {
           "id": "destructive",
@@ -157,12 +157,12 @@
           "declared_severity": "high",
           "context": "inline-code",
           "file": "references/final-review.md",
-          "line": 45,
+          "line": 55,
           "match": "rm -rf <workspace>`) — the git history is",
           "evidence": "delete this plan's workspace (`rm -rf <workspace>`) — the git history is"
         }
       ],
-      "fingerprint": "9cadfab110876fb9"
+      "fingerprint": "6523daef52003c54"
     },
     {
       "name": "writing-skills",
@@ -174,7 +174,7 @@
       "tier_name": "exec",
       "file_count": 10,
       "unscanned_files": 1,
-      "bytes": 108915,
+      "bytes": 110106,
       "findings": [
         {
           "id": "unpinned-install",
@@ -187,7 +187,7 @@
           "evidence": "\"Install required package: `pip install pypdf`"
         }
       ],
-      "fingerprint": "35bb58ede1cbfdfb"
+      "fingerprint": "9dc1eedcf311cff5"
     },
     {
       "name": "dispatching-parallel-agents",
@@ -209,13 +209,13 @@
       "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
       "grade": "A",
       "score": 100,
-      "tier": 2,
-      "tier_name": "write",
+      "tier": 3,
+      "tier_name": "exec",
       "file_count": 3,
       "unscanned_files": 2,
-      "bytes": 21335,
+      "bytes": 23384,
       "findings": [],
-      "fingerprint": "6abb2f8c51feca51"
+      "fingerprint": "76fd85c651df0d4d"
     },
     {
       "name": "finishing-a-development-branch",
@@ -227,9 +227,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 7729,
+      "bytes": 11324,
       "findings": [],
-      "fingerprint": "8d565b86878ae142"
+      "fingerprint": "492055bea419630d"
     },
     {
       "name": "receiving-code-review",
@@ -255,9 +255,9 @@
       "tier_name": "exec",
       "file_count": 2,
       "unscanned_files": 0,
-      "bytes": 9407,
+      "bytes": 8955,
       "findings": [],
-      "fingerprint": "ddbf86572e3c326c"
+      "fingerprint": "32a83cdc0cace356"
     },
     {
       "name": "systematic-debugging",
@@ -269,9 +269,9 @@
       "tier_name": "exec",
       "file_count": 6,
       "unscanned_files": 0,
-      "bytes": 28993,
+      "bytes": 29183,
       "findings": [],
-      "fingerprint": "b3d668dec8566d91"
+      "fingerprint": "c7a645788057712f"
     },
     {
       "name": "test-driven-development",
@@ -297,9 +297,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 6803,
+      "bytes": 8659,
       "findings": [],
-      "fingerprint": "20f7b4815e124ed1"
+      "fingerprint": "7f191c1ff163c65e"
     },
     {
       "name": "using-superpowers",
@@ -311,9 +311,9 @@
       "tier_name": "exec",
       "file_count": 8,
       "unscanned_files": 0,
-      "bytes": 20564,
+      "bytes": 20818,
       "findings": [],
-      "fingerprint": "cb8e1fa64e6482f9"
+      "fingerprint": "4e7c9d65616b971b"
     },
     {
       "name": "verification-before-completion",
@@ -339,9 +339,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 10317,
+      "bytes": 10289,
       "findings": [],
-      "fingerprint": "55c6ba20633d25fd"
+      "fingerprint": "d0474e2839b37979"
     }
   ]
 }

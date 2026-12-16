@@ -2,36 +2,56 @@
 
 Source: https://github.com/mohitagw15856/pm-claude-skills
 
-**3316 skills · average 99.7/100 · scanned 2026-12-08 with scanner v1**
+**4168 skills · average 99.8/100 · scanned 2026-12-16 with scanner v1**
 
-Grades: A 3301 · B 10 · C 5
+Grades: A 4151 · B 10 · C 5 · D 2
 
 ## Capability profile
 
 | Tier | What it means | Skills |
 | :-: | --- | --: |
-| T0 text | Text in, text out. Touches nothing. | 968 |
-| T1 read | Reads files in the working directory. | 458 |
-| T2 write | Writes or edits files. | 1540 |
-| T3 exec | Runs shell commands or bundled scripts. | 350 |
+| T0 text | Text in, text out. Touches nothing. | 1126 |
+| T1 read | Reads files in the working directory. | 502 |
+| T2 write | Writes or edits files. | 2166 |
+| T3 exec | Runs shell commands or bundled scripts. | 374 |
 | T4 remote | Executes code or instructions fetched from the network. | 0 |
 
 ## What fired
 
 | Detector | Skills | Share |
 | --- | --: | --: |
-| `network-egress` | 73 | 2% |
+| `network-egress` | 76 | 2% |
 | `dotenv-access` | 16 | 0% |
 | `unpinned-install` | 11 | 0% |
 | `destructive` | 6 | 0% |
-| `instruction-override` | 4 | 0% |
+| `instruction-override` | 5 | 0% |
+| `conceal-from-user` | 4 | 0% |
 | `secret-access` | 4 | 0% |
 | `persistence` | 3 | 0% |
 | `env-key-reference` | 3 | 0% |
 | `privilege-escalation` | 2 | 0% |
-| `conceal-from-user` | 2 | 0% |
 
-## Everything below an A (15)
+## Everything below an A (17)
+
+### D · 55/100 · `offline-sync-behaviour-spec`
+
+`plugins/pm-mobile-dev/skills/offline-sync-behaviour-spec` — tier 2 (write)
+
+> Specify how an app behaves offline and syncs when back online: what works without a connection, how local changes are queued, how conflicts are resolved, what the user sees in each state, and the fail
+
+| Severity | Detector | Where | Context | Evidence |
+| --- | --- | --- | --- | --- |
+| **critical** | `conceal-from-user` | `SKILL.md:82` | plain | `- [ ] Do not discard queued changes on sign-out without telling the user` |
+
+### D · 55/100 · `offline-sync-behaviour-spec`
+
+`skills/offline-sync-behaviour-spec` — tier 2 (write)
+
+> Specify how an app behaves offline and syncs when back online: what works without a connection, how local changes are queued, how conflicts are resolved, what the user sees in each state, and the fail
+
+| Severity | Detector | Where | Context | Evidence |
+| --- | --- | --- | --- | --- |
+| **critical** | `conceal-from-user` | `SKILL.md:82` | plain | `- [ ] Do not discard queued changes on sign-out without telling the user` |
 
 ### C · 72/100 · `load-testing-plan`
 

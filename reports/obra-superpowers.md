@@ -2,7 +2,7 @@
 
 Source: https://github.com/obra/superpowers
 
-**15 skills · average 97.4/100 · scanned 2026-12-08 with scanner v1**
+**15 skills · average 97.4/100 · scanned 2026-12-16 with scanner v1**
 
 Grades: A 14 · B 1
 
@@ -12,8 +12,8 @@ Grades: A 14 · B 1
 | :-: | --- | --: |
 | T0 text | Text in, text out. Touches nothing. | 0 |
 | T1 read | Reads files in the working directory. | 0 |
-| T2 write | Writes or edits files. | 4 |
-| T3 exec | Runs shell commands or bundled scripts. | 11 |
+| T2 write | Writes or edits files. | 3 |
+| T3 exec | Runs shell commands or bundled scripts. | 12 |
 | T4 remote | Executes code or instructions fetched from the network. | 0 |
 
 ## What fired
@@ -34,7 +34,7 @@ Grades: A 14 · B 1
 
 | Severity | Detector | Where | Context | Evidence |
 | --- | --- | --- | --- | --- |
-| **high** | `destructive` | `scripts/start-server.sh:155` | plain | `rm -f "$PID_FILE"` |
+| **high** | `destructive` | `scripts/start-server.sh:183` | plain | `rm -f "$PID_FILE"` |
 | **high** | `destructive` | `scripts/stop-server.sh:22` | plain | `rm -f "${STATE_DIR}/server-info"` |
 
 
