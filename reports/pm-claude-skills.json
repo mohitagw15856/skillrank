@@ -2,22 +2,22 @@
   "slug": "pm-claude-skills",
   "name": "pm-claude-skills",
   "url": "https://github.com/mohitagw15856/pm-claude-skills",
-  "scanned_at": "2026-12-16",
+  "scanned_at": "2026-12-22",
   "scanner_version": 1,
-  "skill_count": 4168,
+  "skill_count": 4241,
   "average_score": 99.8,
   "repo_grade": "A",
   "distribution": {
-    "A": 4151,
+    "A": 4224,
     "B": 10,
     "C": 5,
     "D": 2,
     "F": 0
   },
   "tiers": {
-    "0": 1126,
-    "1": 502,
-    "2": 2166,
+    "0": 1178,
+    "1": 503,
+    "2": 2186,
     "3": 374,
     "4": 0
   },
@@ -3894,7 +3894,7 @@
       "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4732,
+      "bytes": 4872,
       "findings": [
         {
           "id": "network-egress",
@@ -3922,7 +3922,7 @@
           "declared_severity": "medium",
           "context": "inline-code",
           "file": "SKILL.md",
-          "line": 26,
+          "line": 28,
           "match": "curl",
           "evidence": "1. **HTTP first (the 5-second answer):** `curl -sI -m 10 -o /dev/null -w \"%{http_code} %{time_total}s %{remote_ip}\\n\" \"https://example.com\"` — status, total time, and which IP answered in one line. 20"
         },
@@ -3938,7 +3938,7 @@
           "rollup": true
         }
       ],
-      "fingerprint": "886b168b76f0dbd8"
+      "fingerprint": "1546f87dce416631"
     },
     {
       "name": "site-check",
@@ -3950,7 +3950,7 @@
       "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4732,
+      "bytes": 4872,
       "findings": [
         {
           "id": "network-egress",
@@ -3978,7 +3978,7 @@
           "declared_severity": "medium",
           "context": "inline-code",
           "file": "SKILL.md",
-          "line": 26,
+          "line": 28,
           "match": "curl",
           "evidence": "1. **HTTP first (the 5-second answer):** `curl -sI -m 10 -o /dev/null -w \"%{http_code} %{time_total}s %{remote_ip}\\n\" \"https://example.com\"` — status, total time, and which IP answered in one line. 20"
         },
@@ -3994,7 +3994,7 @@
           "rollup": true
         }
       ],
-      "fingerprint": "886b168b76f0dbd8"
+      "fingerprint": "1546f87dce416631"
     },
     {
       "name": "sports-scores",
@@ -9224,9 +9224,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 2015,
+      "bytes": 2112,
       "findings": [],
-      "fingerprint": "3409aacb86d4c255"
+      "fingerprint": "559594d95bc53d2e"
     },
     {
       "name": "benefits-decoder",
@@ -12634,9 +12634,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 2107,
+      "bytes": 2204,
       "findings": [],
-      "fingerprint": "0f9454324ec0dbfc"
+      "fingerprint": "b62f0906ac2fa309"
     },
     {
       "name": "claim-denial-decoder",
@@ -15784,9 +15784,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 2012,
+      "bytes": 2109,
       "findings": [],
-      "fingerprint": "fb387bbb660482ae"
+      "fingerprint": "47069a81d5758a88"
     },
     {
       "name": "cn-labour-contract-decoder",
@@ -19536,9 +19536,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 2341,
+      "bytes": 2438,
       "findings": [],
-      "fingerprint": "b5d512788d33db05"
+      "fingerprint": "72b177c05a1a9138"
     },
     {
       "name": "company-tailored-cv",
@@ -20939,6 +20939,174 @@
       "bytes": 4028,
       "findings": [],
       "fingerprint": "620452521574b2b0"
+    },
+    {
+      "name": "counsel-contract-intake-triage",
+      "path": "plugins/pm-inhouse-counsel/skills/counsel-contract-intake-triage",
+      "description": "Sort an incoming contract request from the business into a route: sign on the standard form, review by a paralegal against the playbook, review by a lawyer, or send outside. Use when asked to triage a",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4187,
+      "findings": [],
+      "fingerprint": "1ff9ff59cf8594b9"
+    },
+    {
+      "name": "counsel-contract-intake-triage",
+      "path": "skills/counsel-contract-intake-triage",
+      "description": "Sort an incoming contract request from the business into a route: sign on the standard form, review by a paralegal against the playbook, review by a lawyer, or send outside. Use when asked to triage a",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4187,
+      "findings": [],
+      "fingerprint": "1ff9ff59cf8594b9"
+    },
+    {
+      "name": "counsel-legal-workload-report",
+      "path": "plugins/pm-inhouse-counsel/skills/counsel-legal-workload-report",
+      "description": "Turn a list of matters and requests into a report on the legal team's workload: volume by type and business unit, time to first response and to completion, what is stuck and why, and outside spend aga",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3860,
+      "findings": [],
+      "fingerprint": "1806f095e1219b1f"
+    },
+    {
+      "name": "counsel-legal-workload-report",
+      "path": "skills/counsel-legal-workload-report",
+      "description": "Turn a list of matters and requests into a report on the legal team's workload: volume by type and business unit, time to first response and to completion, what is stuck and why, and outside spend aga",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3860,
+      "findings": [],
+      "fingerprint": "1806f095e1219b1f"
+    },
+    {
+      "name": "counsel-obligations-register",
+      "path": "plugins/pm-inhouse-counsel/skills/counsel-obligations-register",
+      "description": "Turn a signed contract into a register of what each party must do after signature: obligation, who owes it, when or on what trigger, the internal owner, the evidence to keep and what follows if it is ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4027,
+      "findings": [],
+      "fingerprint": "351114a602dd510b"
+    },
+    {
+      "name": "counsel-obligations-register",
+      "path": "skills/counsel-obligations-register",
+      "description": "Turn a signed contract into a register of what each party must do after signature: obligation, who owes it, when or on what trigger, the internal owner, the evidence to keep and what follows if it is ",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4027,
+      "findings": [],
+      "fingerprint": "351114a602dd510b"
+    },
+    {
+      "name": "counsel-outside-instruction-letter",
+      "path": "plugins/pm-inhouse-counsel/skills/counsel-outside-instruction-letter",
+      "description": "Draft the letter that instructs a law firm on a new matter: background, the questions to answer, what is out of scope, the people, the deliverables, the fee arrangement and budget, reporting and billi",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4102,
+      "findings": [],
+      "fingerprint": "39d7bfc8e1745269"
+    },
+    {
+      "name": "counsel-outside-instruction-letter",
+      "path": "skills/counsel-outside-instruction-letter",
+      "description": "Draft the letter that instructs a law firm on a new matter: background, the questions to answer, what is out of scope, the people, the deliverables, the fee arrangement and budget, reporting and billi",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4102,
+      "findings": [],
+      "fingerprint": "39d7bfc8e1745269"
+    },
+    {
+      "name": "counsel-outside-invoice-review",
+      "path": "plugins/pm-inhouse-counsel/skills/counsel-outside-invoice-review",
+      "description": "Review a law firm's invoice against the engagement letter and billing guidelines: rates, staffing, block billing, vague narratives, duplicated work, disbursements and the budget. Use when asked to rev",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4326,
+      "findings": [],
+      "fingerprint": "72115e7da87d923c"
+    },
+    {
+      "name": "counsel-outside-invoice-review",
+      "path": "skills/counsel-outside-invoice-review",
+      "description": "Review a law firm's invoice against the engagement letter and billing guidelines: rates, staffing, block billing, vague narratives, duplicated work, disbursements and the budget. Use when asked to rev",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4326,
+      "findings": [],
+      "fingerprint": "72115e7da87d923c"
+    },
+    {
+      "name": "counsel-playbook-check",
+      "path": "plugins/pm-inhouse-counsel/skills/counsel-playbook-check",
+      "description": "Compare a draft contract with the company's negotiation playbook, clause by clause: where the draft matches the preferred position, where it sits at a fallback, and where it is outside what the playbo",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4188,
+      "findings": [],
+      "fingerprint": "b954a2202497477d"
+    },
+    {
+      "name": "counsel-playbook-check",
+      "path": "skills/counsel-playbook-check",
+      "description": "Compare a draft contract with the company's negotiation playbook, clause by clause: where the draft matches the preferred position, where it sits at a fallback, and where it is outside what the playbo",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4188,
+      "findings": [],
+      "fingerprint": "b954a2202497477d"
     },
     {
       "name": "counteroffer-decoder",
@@ -27614,9 +27782,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4656,
+      "bytes": 4709,
       "findings": [],
-      "fingerprint": "b406414914f453cc"
+      "fingerprint": "85c2564c8fc825ff"
     },
     {
       "name": "experiment-designer",
@@ -27628,9 +27796,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4656,
+      "bytes": 4709,
       "findings": [],
-      "fingerprint": "b406414914f453cc"
+      "fingerprint": "85c2564c8fc825ff"
     },
     {
       "name": "experiment-plan-with-controls",
@@ -32794,9 +32962,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3392,
+      "bytes": 3477,
       "findings": [],
-      "fingerprint": "82cff3acea69b78a"
+      "fingerprint": "4e1708953c0734c5"
     },
     {
       "name": "iep-goal-support",
@@ -32808,9 +32976,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3392,
+      "bytes": 3477,
       "findings": [],
-      "fingerprint": "82cff3acea69b78a"
+      "fingerprint": "4e1708953c0734c5"
     },
     {
       "name": "iep-goal-writer",
@@ -32822,9 +32990,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3214,
+      "bytes": 3268,
       "findings": [],
-      "fingerprint": "403fb67e86590cf0"
+      "fingerprint": "afa903d30b2106cd"
     },
     {
       "name": "iep-goal-writer",
@@ -32836,9 +33004,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3214,
+      "bytes": 3268,
       "findings": [],
-      "fingerprint": "403fb67e86590cf0"
+      "fingerprint": "afa903d30b2106cd"
     },
     {
       "name": "image-delivery-notes",
@@ -33746,9 +33914,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 2086,
+      "bytes": 2183,
       "findings": [],
-      "fingerprint": "51486d03a083fd2a"
+      "fingerprint": "96d0a73c93627285"
     },
     {
       "name": "insurance-policy-decoder",
@@ -35734,9 +35902,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5425,
+      "bytes": 6070,
       "findings": [],
-      "fingerprint": "612762357b39fbd1"
+      "fingerprint": "92c70af470797f11"
     },
     {
       "name": "late-invoice-chaser",
@@ -35748,9 +35916,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5425,
+      "bytes": 6070,
       "findings": [],
-      "fingerprint": "612762357b39fbd1"
+      "fingerprint": "92c70af470797f11"
     },
     {
       "name": "late-invoice-escalation",
@@ -35762,9 +35930,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5860,
+      "bytes": 5917,
       "findings": [],
-      "fingerprint": "75aa6cb69bcb80fd"
+      "fingerprint": "a7936dfc7995f25b"
     },
     {
       "name": "late-invoice-escalation",
@@ -35776,9 +35944,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5860,
+      "bytes": 5917,
       "findings": [],
-      "fingerprint": "75aa6cb69bcb80fd"
+      "fingerprint": "a7936dfc7995f25b"
     },
     {
       "name": "launch-post",
@@ -35880,6 +36048,20 @@
     },
     {
       "name": "law-arbitral-institution-comparison",
+      "path": "skills-i18n/zh/law-arbitral-institution-comparison",
+      "description": "为一项交易或争议准备仲裁机构对比表：针对每家机构列出客户关心的要点（现行规则版本、仲裁庭的组成方式、紧急仲裁员和快速程序、默认语言、收费依据、裁决核阅、常见使用者），以问题表的形式呈现，每一项注明应核对的官方来源，并且只根据所提供的材料填写。当被要求对比 CIETAC、HKIAC、SIAC 和 ICC、选哪家仲裁机构、对比几家仲裁机构，或准备一份关于仲裁选择的客户说明时使用。产出一张带来源栏的对比",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1801,
+      "findings": [],
+      "fingerprint": "6b4564ff6252c165"
+    },
+    {
+      "name": "law-arbitral-institution-comparison",
       "path": "skills/law-arbitral-institution-comparison",
       "description": "Prepare a comparison sheet of arbitral institutions for a deal or dispute: for each institution the points a client asks about (rules edition, how the tribunal is appointed, emergency and expedited pr",
       "grade": "A",
@@ -35905,6 +36087,20 @@
       "bytes": 3909,
       "findings": [],
       "fingerprint": "674ae99eca8ddbef"
+    },
+    {
+      "name": "law-arbitration-clause-check",
+      "path": "skills-i18n/zh/law-arbitration-clause-check",
+      "description": "阅读一条仲裁条款，报告它确定了什么、留下了哪些空白：机构与规则、仲裁地、语言、仲裁员人数与指定方式、合同准据法和仲裁条款本身的准据法、仲裁前置步骤、临时措施、保密、追加当事人及多份合同的问题，并引用原文。当被要求检查这条仲裁条款、这条争议解决条款能不能用、检查仲裁条款、仲裁条款有没有漏洞，或在签约前、提起仲裁前使用。产出一张要素表、一份缺漏与歧义清单、供律师考虑的起草方案，以及向仲裁地律师提出的问",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1657,
+      "findings": [],
+      "fingerprint": "53f84741b77af3fb"
     },
     {
       "name": "law-arbitration-clause-check",
@@ -35936,6 +36132,20 @@
     },
     {
       "name": "law-bilingual-clause-aligner",
+      "path": "skills-i18n/zh/law-bilingual-clause-aligner",
+      "description": "把合同的英文版和中文版逐条并列，标出两个版本说法不同的每一处：一个版本有而另一个版本没有的义务，不同的当事人、数字、日期、条件或义务程度。当被要求比较中英文版本、核对两个语言版本是否一致、中英文合同对照、两个版本有没有不一致，或审阅一份双语合同时使用。产出一张对照表、一份按严重程度排序并引用双方原文的差异清单，以及提交给负责律师的问题。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1722,
+      "findings": [],
+      "fingerprint": "d63ac8193ed22a34"
+    },
+    {
+      "name": "law-bilingual-clause-aligner",
       "path": "skills/law-bilingual-clause-aligner",
       "description": "Set the English and Chinese versions of a contract side by side, clause by clause, and flag every place where the two say different things: an obligation in one and not the other, a different party, n",
       "grade": "A",
@@ -35961,6 +36171,20 @@
       "bytes": 3337,
       "findings": [],
       "fingerprint": "4d6810af25a30c11"
+    },
+    {
+      "name": "law-board-risk-memo-zh",
+      "path": "skills-i18n/zh/law-board-risk-memo-zh",
+      "description": "为客户的董事或高级管理人员（非法律专业人士）用中文撰写一页纸的风险提示：两行说明事项，三到五项要紧的风险及其可能后果和律师意见中的涉及金额，管理层须在何时之前作出什么决定或采取什么行动，以及仍不确定的事项，全部取自所提供的法律意见。当被要求给董事长写一页纸的备忘录、给领导写一页纸的风险提示、用中文向董事会概述我们的意见，或为高层会议准备汇报材料时使用。产出一页纸的备忘录、可直接发消息的两行版本，以",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1528,
+      "findings": [],
+      "fingerprint": "75bf928fc23d7602"
     },
     {
       "name": "law-board-risk-memo-zh",
@@ -35992,6 +36216,20 @@
     },
     {
       "name": "law-bond-call-response",
+      "path": "skills-i18n/zh/law-bond-call-response",
+      "description": "在履约保函、预付款保函或质保金保函被索兑或面临索兑威胁时组织应对：阅读保函本身的条款，列明事实和日期，列出立即要做的实际步骤、向银行所在地和准据法所属地律师提出的问题、需要准备的函件以及需要固定的证据。当被要求处理业主要兑付我方保函、业主要兑付保函怎么办、回应保函项下的索赔，或为可能发生的索兑做准备时使用。产出保函摘要、时间线、最初四十八小时的行动清单、向律师提出的问题以及保留权利函草稿。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1729,
+      "findings": [],
+      "fingerprint": "c36ff166c05bbdeb"
+    },
+    {
+      "name": "law-bond-call-response",
       "path": "skills/law-bond-call-response",
       "description": "Organise the response when a performance bond, advance payment guarantee or retention bond is called or a call is threatened: read the instrument's own terms, set out the facts and dates, list immedia",
       "grade": "A",
@@ -36017,6 +36255,20 @@
       "bytes": 3642,
       "findings": [],
       "fingerprint": "fea59eef9115e63a"
+    },
+    {
+      "name": "law-chinese-document-summary",
+      "path": "skills-i18n/zh/law-chinese-document-summary",
+      "description": "为读不懂中文的同事或客户用英文概述一份中文文件：这是什么文件、由谁在何时出具、逐点说了什么、要求做什么以及期限，并标出不确定的段落、印章、手写内容和格式化用语。当被要求说明这份中文文件讲了什么、给伦敦做个摘要、把这份中文文件给外方同事做个英文摘要，或对一批中文文件作初步筛选时使用。产出结构化的英文摘要（关键段落附中文原文）、每一部分的把握程度说明，以及是否需要全文翻译的意见。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1565,
+      "findings": [],
+      "fingerprint": "18e2a317affc5b00"
     },
     {
       "name": "law-chinese-document-summary",
@@ -36048,6 +36300,20 @@
     },
     {
       "name": "law-claim-notice-drafter",
+      "path": "skills-i18n/zh/law-claim-notice-drafter",
+      "description": "根据现场事实起草施工或工程合同项下的第一份索赔通知：事件、当事人知悉的时间、所依据的条款、目前已知的工期和费用主张、正在保存的记录以及权利保留，并采用合同要求的形式。当被要求起草索赔通知、写工期延误通知、起草索赔通知、工期延误通知怎么写，或需要对现场事件迅速作出反应时使用。产出英文通知、必要时供项目部使用的中文版本，以及发出前必须核对的事项清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1601,
+      "findings": [],
+      "fingerprint": "09fcd391a437dc4f"
+    },
+    {
+      "name": "law-claim-notice-drafter",
       "path": "skills/law-claim-notice-drafter",
       "description": "Draft a first notice of claim under a construction or engineering contract from the site facts: the event, when the party became aware, the clause relied on, what is claimed in time and money so far a",
       "grade": "A",
@@ -36073,6 +36339,20 @@
       "bytes": 3659,
       "findings": [],
       "fingerprint": "9efb13d29557d861"
+    },
+    {
+      "name": "law-client-alert-drafter",
+      "path": "skills-i18n/zh/law-client-alert-drafter",
+      "description": "根据所提供的原文，用英文和中文起草关于一部新法律、法规、案例或政策文件的客户简报：变了什么、影响谁、该做什么以及期限，每一项陈述都对应原文的条款或段落，原文没有说到的内容一律标为未定。当被要求写一份客户简报、写一份法规更新简报、就这部新规起草法律更新，或准备一份双语简报时使用。产出两种语言的简报、把每一项陈述对应到原文的来源表，以及发布前供合伙人核实的要点清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1534,
+      "findings": [],
+      "fingerprint": "b9cdacf699d8f801"
     },
     {
       "name": "law-client-alert-drafter",
@@ -36104,6 +36384,20 @@
     },
     {
       "name": "law-client-explainer-zh",
+      "path": "skills-i18n/zh/law-client-explainer-zh",
+      "description": "把一份英文法律意见、条款清单或合同摘要改写成中方客户业务团队可以照着做的白话中文说明：这对他们意味着什么、必须在何时之前做什么、需要决定什么、哪些还没有定，并把法律术语用两种语言并列保留。当被要求用中文向客户解释这份意见、把这份法律意见用中文讲清楚、给客户业务部门写个说明，或准备一份中文说明函时使用。产出一份包含行动事项、待决事项和术语对照表的简短中文说明，以及英文原文不够清楚之处的清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1590,
+      "findings": [],
+      "fingerprint": "f9c7be26de7e1180"
+    },
+    {
+      "name": "law-client-explainer-zh",
       "path": "skills/law-client-explainer-zh",
       "description": "Turn an English advice note, term sheet or contract summary into a plain Chinese explanation that a Chinese client's business team can act on: what it means for them, what they must do and by when, wh",
       "grade": "A",
@@ -36129,6 +36423,20 @@
       "bytes": 4264,
       "findings": [],
       "fingerprint": "0a1d538c33ed3ff9"
+    },
+    {
+      "name": "law-concession-offtake-review",
+      "path": "skills-i18n/zh/law-concession-offtake-review",
+      "description": "为投资人或承包商初步审阅特许经营协议、购电协议或承购协议：期限和生效条件、电价或付款及其调整、可用率和性能、照付不议、法律变更和政治事件、终止及终止补偿、政府支持和介入权，以及它与施工合同是否衔接。当被要求审查购电协议、审查特许经营协议、判断这份承购协议是否可融资，或为投资团队概述特许经营协议时使用。产出关键条款摘要、引用条款原文的风险表、与施工合同不匹配之处的清单，以及向当地律师和贷款人提出的问",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1737,
+      "findings": [],
+      "fingerprint": "fb8963a74f79250f"
     },
     {
       "name": "law-concession-offtake-review",
@@ -36160,6 +36468,20 @@
     },
     {
       "name": "law-contract-notice-tracker",
+      "path": "skills-i18n/zh/law-contract-notice-tracker",
+      "description": "把施工或工程合同中的每一项通知义务汇总到一张表里：谁必须通知谁、通知什么、以何种形式、按合同原文在多长期间内，以及合同对逾期通知的后果怎么写。当被要求列出通知条款、找出时效条款、把合同里的通知义务和时限列出来、索赔通知期限在哪一条，或在项目开始时梳理合同使用。产出一张附条款号和原文的通知义务表、一份按合同写法构成先决条件的义务清单，以及给项目部的准备清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1589,
+      "findings": [],
+      "fingerprint": "47f506f445cb523c"
+    },
+    {
+      "name": "law-contract-notice-tracker",
       "path": "skills/law-contract-notice-tracker",
       "description": "Pull every notice obligation out of a construction or engineering contract into one table: who must notify whom, of what, in what form, within what period as the contract words it, and what the contra",
       "grade": "A",
@@ -36185,6 +36507,20 @@
       "bytes": 4002,
       "findings": [],
       "fingerprint": "1da5514823d397f8"
+    },
+    {
+      "name": "law-data-transfer-questions",
+      "path": "skills-i18n/zh/law-data-transfer-questions",
+      "description": "就交易、争议、调查或集团项目中把数据传出中国内地一事，准备事实调查问题和向中国律师提出的问题：什么数据、谁的数据、多少、传到哪里、为什么、谁能访问、可能需要走哪条路径，以及这对披露、尽职调查或文件审阅意味着什么。当被要求回答这些文件能不能发到境外、数据出境要问哪些问题、尽调中的数据传输问题，或规划一次跨境文件审阅时使用。产出一张数据梳理表、向中国律师提出的问题、可以提出讨论的实际方案（境内审阅、脱",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1770,
+      "findings": [],
+      "fingerprint": "e78d8e6a3a50ba5b"
     },
     {
       "name": "law-data-transfer-questions",
@@ -36216,6 +36552,20 @@
     },
     {
       "name": "law-dd-red-flag-report",
+      "path": "skills-i18n/zh/law-dd-red-flag-report",
+      "description": "把尽职调查的发现写成供客户决策者阅读的重大问题报告：每个问题发现了什么、出处在哪里、为什么关系到价值或风险、在交易中可以怎样处理（价格、先决条件、赔偿、保证、放弃交易），以及哪些内容尚未审阅。当被要求写重大问题报告、写尽调重大问题报告、概述尽调发现，或向投资委员会汇报时使用。产出按重要程度排序的问题表、中英文一页摘要、数据室的缺漏清单，以及供交易文件处理的要点。",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1603,
+      "findings": [],
+      "fingerprint": "377001659c4ec58d"
+    },
+    {
+      "name": "law-dd-red-flag-report",
       "path": "skills/law-dd-red-flag-report",
       "description": "Turn due diligence findings into a red-flag report for a client's decision-makers: each issue with what was found and where, why it matters to value or risk, how it can be dealt with in the deal (pric",
       "grade": "A",
@@ -36241,6 +36591,20 @@
       "bytes": 4138,
       "findings": [],
       "fingerprint": "4fcae24dcb16252f"
+    },
+    {
+      "name": "law-dd-request-list",
+      "path": "skills-i18n/zh/law-dd-request-list",
+      "description": "为境外能源或基础设施标的起草一份针对该资产量身定制的法律尽职调查清单：公司与权属、项目协议（特许经营、承购、施工、运营、土地）、许可、融资与担保、争议、劳动、环境和社会事项，每一项都是带编号的资料要求，并说明提出的原因和优先级。当被要求准备尽职调查清单、起草尽调清单、该向卖方要哪些资料，或对项目公司启动尽调时使用。产出一份卖方可以直接填答的双语清单表、一份首日优先事项短清单，以及就范围向客户提出的",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1695,
+      "findings": [],
+      "fingerprint": "1003fd0f082f6af2"
     },
     {
       "name": "law-dd-request-list",
@@ -36272,6 +36636,20 @@
     },
     {
       "name": "law-delay-chronology",
+      "path": "skills-i18n/zh/law-delay-chronology",
+      "description": "根据英文或中文的邮件、函件、施工日志、会议纪要和进度计划，为项目上的延误或干扰事件建立一份带日期的时间线：每个事件一行，旁边注明来源文件和行为方，并标出各来源之间的空白或矛盾。当被要求建立时间线、把延误事件按顺序排好、整理延误事件时间线、把往来函件按时间排出来，或为索赔、专家会议或证人会议做准备时使用。产出一张时间线表、文件之间的冲突清单、没有证据的时间段清单，以及需要索取的文件。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1511,
+      "findings": [],
+      "fingerprint": "14735afd0eb23ff1"
+    },
+    {
+      "name": "law-delay-chronology",
       "path": "skills/law-delay-chronology",
       "description": "Build a dated chronology of a delay or disruption on a project from emails, letters, site diaries, minutes and programmes, in English or Chinese: one row per event with the source document beside it, ",
       "grade": "A",
@@ -36297,6 +36675,20 @@
       "bytes": 4048,
       "findings": [],
       "fingerprint": "6c6e77c67e4424b5"
+    },
+    {
+      "name": "law-dispute-board-referral-outline",
+      "path": "skills-i18n/zh/law-dispute-board-referral-outline",
+      "description": "根据合同和事实，为向争议裁决或避免委员会提交争议（或对提交作出答复）列出大纲：已经形成的争议、委员会依条款享有的管辖权、请求作出的决定、附文件的事实、按争点展开的合同论证、救济，以及按合同原文列出的程序步骤和期间。当被要求准备向争议委员会提交、准备提交争议评审委员会、答复 DAAB 的提交，或规划仲裁前的争议解决步骤时使用。产出一份提交大纲、一份文件清单、一张列明合同步骤及待核实日期的表，以及需要",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1716,
+      "findings": [],
+      "fingerprint": "5c77d45abce9c72e"
     },
     {
       "name": "law-dispute-board-referral-outline",
@@ -36328,6 +36720,20 @@
     },
     {
       "name": "law-document-review-protocol",
+      "path": "skills-i18n/zh/law-document-review-protocol",
+      "description": "为争议或调查中的双语文件集撰写第一轮审阅规则：争点、标签及各自的含义、如何处理中文文件、聊天记录、中英混杂的邮件往来和扫描件、特权和保密标记、上报流程以及质量检查。当被要求搭建文件审阅流程、制定文件审阅规则、为审阅人员写一份标注手册，或向律师助理布置审阅工作时使用。产出一份带标签表和示例的审阅规则、一页双语的审阅人员速查表，以及用于质量控制的抽样方案。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1692,
+      "findings": [],
+      "fingerprint": "8f2e8d61faca5ad0"
+    },
+    {
+      "name": "law-document-review-protocol",
       "path": "skills/law-document-review-protocol",
       "description": "Write a first-pass review protocol for a bilingual document set in a dispute or investigation: the issues, the tags and what each means, how to handle Chinese-language items, chat messages, mixed-lang",
       "grade": "A",
@@ -36353,6 +36759,20 @@
       "bytes": 4053,
       "findings": [],
       "fingerprint": "a2b822e6dde3891f"
+    },
+    {
+      "name": "law-enforcement-question-list",
+      "path": "skills-i18n/zh/law-enforcement-question-list",
+      "description": "准备就某地承认和执行仲裁裁决或判决向当地律师提出的问题：适用的制度、程序和法院、需要的文件和译文、期限、实践中被执行人据以抗辩的理由、针对财产的临时措施、费用和大致耗时，以及对债务人财产的了解。当被要求回答这份裁决怎么执行、裁决怎么在境外执行、就执行问题向当地律师提问，或在提起索赔前评估执行前景时使用。产出按主题分类的问题清单、财产信息表、待确认的文件清单，以及给律师的委托函草稿。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1640,
+      "findings": [],
+      "fingerprint": "36caa7ac73c0d4bc"
     },
     {
       "name": "law-enforcement-question-list",
@@ -36384,6 +36804,20 @@
     },
     {
       "name": "law-eot-claim-narrative",
+      "path": "skills-i18n/zh/law-eot-claim-narrative",
+      "description": "根据时间线和合同起草工期延长索赔的事实陈述：每个延误事件发生了什么、所依据的合同理由、已发出的通知、进度记录所显示的对工程的影响以及支持文件，把延误分析和天数留给工期专家。当被要求起草工期延长索赔、起草工期延长索赔报告、把我们的延误索赔写出来，或把时间线转成索赔文件时使用。产出按事件展开的索赔陈述、通知合规情况表、证据索引，以及向延误分析师提出的问题清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1601,
+      "findings": [],
+      "fingerprint": "4cca5f907cbe4469"
+    },
+    {
+      "name": "law-eot-claim-narrative",
       "path": "skills/law-eot-claim-narrative",
       "description": "Draft the narrative of an extension of time claim from a chronology and the contract: each delay event with what happened, the contractual ground relied on, the notices given, the effect on the works ",
       "grade": "A",
@@ -36409,6 +36843,20 @@
       "bytes": 3935,
       "findings": [],
       "fingerprint": "bfbcc58da0648715"
+    },
+    {
+      "name": "law-epc-red-flag-review",
+      "path": "skills-i18n/zh/law-epc-red-flag-review",
+      "description": "站在一方的立场对 EPC 或设计施工总承包合同作第一遍风险审阅：范围和业主要求、地质和设计风险、工期和误期违约金、性能保证、责任上限和除外、付款和担保、变更、终止以及争议解决，每一项列明条款号、原文和需要关注的原因。当被要求审阅这份 EPC 合同、审一下这份 EPC 合同、有哪些重大风险点，或准备一份谈判问题清单时使用。产出按风险敞口排序的风险表、缺失或空白条款的清单，以及可以直接带上谈判桌的问题",
+      "grade": "A",
+      "score": 100,
+      "tier": 1,
+      "tier_name": "read",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1683,
+      "findings": [],
+      "fingerprint": "dd65b6394fbd96c9"
     },
     {
       "name": "law-epc-red-flag-review",
@@ -36440,6 +36888,20 @@
     },
     {
       "name": "law-financing-bankability-questions",
+      "path": "skills-i18n/zh/law-financing-bankability-questions",
+      "description": "准备贷款人和出口信贷机构可能就项目合同提出的问题，并对照所提供的文件逐项核查：完工风险和承包商资信、责任上限和担保、免责和补偿事件、直接协议和介入权、担保性转让、保险以及终止付款。当被要求回答贷款人会要求什么、融资方会关注合同里的哪些问题、对 EPC 合同作可融资性审阅，或为与银行谈条款清单做准备时使用。产出一张问题表（列明回答每个问题的条款或缺口）、贷款人会索要的文件清单，以及需要向客户财务团队",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1738,
+      "findings": [],
+      "fingerprint": "643106e760b264df"
+    },
+    {
+      "name": "law-financing-bankability-questions",
       "path": "skills/law-financing-bankability-questions",
       "description": "Prepare the questions lenders and export credit providers are likely to ask about a project's contracts, and check the documents supplied against them: completion risk and contractor credit, caps and ",
       "grade": "A",
@@ -36465,6 +36927,20 @@
       "bytes": 4004,
       "findings": [],
       "fingerprint": "e5f77c7f779473f5"
+    },
+    {
+      "name": "law-force-majeure-notice-drafter",
+      "path": "skills-i18n/zh/law-force-majeure-notice-drafter",
+      "description": "根据事实起草项目合同项下的不可抗力、例外事件或法律变更通知：事件、受影响的义务、合同自身的定义和通知要求、所主张的救济、减损措施和证据，并采用合同要求的形式。当被要求起草不可抗力通知、起草不可抗力通知、就法律变更通知业主，或应对导致停工的事件时使用。产出英文通知和供项目部使用的中文版本、对照合同定义的核对表，以及需要记入日程的后续通知。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1666,
+      "findings": [],
+      "fingerprint": "e92c1d18ac0fd0f0"
     },
     {
       "name": "law-force-majeure-notice-drafter",
@@ -36496,6 +36972,20 @@
     },
     {
       "name": "law-governing-language-check",
+      "path": "skills-i18n/zh/law-governing-language-check",
+      "description": "找出并检验双语合同中的语言效力条款：以哪个版本为准、两个版本对此的说法是否一致、附件、通知和修订是否被涵盖，以及合同在哪些地方没有规定。当被要求回答以哪个语言版本为准、检查语言条款、以哪个语言版本为准、语言条款有没有问题，或在签署双语协议之前使用。产出各版本中条款的原文、一份缺漏清单、供律师考虑的起草方案，以及向当地律师提出的问题。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1643,
+      "findings": [],
+      "fingerprint": "c29bb6a872c2be9b"
+    },
+    {
+      "name": "law-governing-language-check",
       "path": "skills/law-governing-language-check",
       "description": "Find and test the governing-language clause in a bilingual contract: which version prevails, whether the two versions agree about that, whether schedules, notices and amendments are covered, and where",
       "grade": "A",
@@ -36521,6 +37011,20 @@
       "bytes": 3894,
       "findings": [],
       "fingerprint": "fa4b2c98552a66ca"
+    },
+    {
+      "name": "law-interface-risk-matrix",
+      "path": "skills-i18n/zh/law-interface-risk-matrix",
+      "description": "梳理项目各合同（土建、设备供货、安装、电网或公用设施接入、运营维护、燃料或原料）之间的界面，并就每个界面说明：一方的延误或缺陷影响另一方时由谁承担风险、每份合同怎么写，以及哪些风险无人承担。当被要求检查界面风险、梳理多个合同之间的界面风险、我们要把 EPC 拆成几个标段，或审阅多合同结构时使用。产出一张附条款号的界面矩阵、无人承担的风险清单、日期和性能不匹配之处，以及可供客户考虑的方案。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1697,
+      "findings": [],
+      "fingerprint": "32d29ce6c9a1b165"
     },
     {
       "name": "law-interface-risk-matrix",
@@ -36552,6 +37056,20 @@
     },
     {
       "name": "law-jv-consortium-review",
+      "path": "skills-i18n/zh/law-jv-consortium-review",
+      "description": "站在一个成员的立场审阅项目的合资协议或投标联合体协议：工作范围划分和界面、对业主的连带责任、内部如何分担责任、保函和担保、决策机制、资金和利润分配、违约和介入、退出，以及与主合同是否一致。当被要求审阅联合体协议、审查联合体协议、核查我方在这家合资体中的风险敞口，或与当地伙伴一起准备投标时使用。产出引用条款原文的风险表、显示对外和对内敞口的责任图、与主合同之间的缺口，以及一份问题清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1676,
+      "findings": [],
+      "fingerprint": "e96ff781a0c5ad93"
+    },
+    {
+      "name": "law-jv-consortium-review",
       "path": "skills/law-jv-consortium-review",
       "description": "Review a joint venture or bidding consortium agreement for a project from one member's side: scope split and interfaces, joint and several liability to the employer, how liability is shared inside, bo",
       "grade": "A",
@@ -36577,6 +37095,20 @@
       "bytes": 4204,
       "findings": [],
       "fingerprint": "4204649e922455fe"
+    },
+    {
+      "name": "law-listed-disclosure-questions",
+      "path": "skills-i18n/zh/law-listed-disclosure-questions",
+      "description": "在上市公司客户签署、变更、涉诉或丧失一份境外合同或投资时，准备事实清单和向证券律师提出的问题：决定披露与否的事实、相对于合同对方公告的时间安排、与之冲突的保密条款，以及与争议中所持立场的一致性。当被要求回答客户要不要公告这件事、这个境外项目要不要披露、为上市母公司准备披露问题，或协调公告与交易或争议的关系时使用。产出一份事实清单、按上市地分类的向证券律师提出的问题、保密条款核查以及协调时间表。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1716,
+      "findings": [],
+      "fingerprint": "1c68ec6526ea78c1"
     },
     {
       "name": "law-listed-disclosure-questions",
@@ -36608,6 +37140,20 @@
     },
     {
       "name": "law-local-counsel-instruction",
+      "path": "skills-i18n/zh/law-local-counsel-instruction",
+      "description": "起草给另一法域当地律师的委托函：背景、客户及请求进行的利益冲突核查、确切的问题、假设、随附文件、希望的答复形式、期限、希望的收费方式和上限、汇报对象和保密要求。当被要求委托当地律师、给我们的合作律所写信、起草给境外律师的委托函，或向另一个国家的律师征求意见时使用。产出委托函、一份可以用表格作答的带编号问题附表，以及一份记录所作假设的简短内部备注。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1661,
+      "findings": [],
+      "fingerprint": "0f056f4f158965ef"
+    },
+    {
+      "name": "law-local-counsel-instruction",
       "path": "skills/law-local-counsel-instruction",
       "description": "Draft an instruction letter to local counsel in another jurisdiction: background, the client and the conflict check requested, the exact questions, assumptions, documents enclosed, the form of answer ",
       "grade": "A",
@@ -36633,6 +37179,20 @@
       "bytes": 3652,
       "findings": [],
       "fingerprint": "10b73b7f8e345456"
+    },
+    {
+      "name": "law-matter-glossary",
+      "path": "skills-i18n/zh/law-matter-glossary",
+      "description": "为一个案件建立并维护中英文术语表：定义术语、当事人名称、项目和技术术语以及反复出现的法律用语，每一项列明选定的译法、来源和不应使用的译法。当被要求为本案建立术语表、保持译文一致、做一份中英文术语表、统一术语翻译，或让译员或新成员上手时使用。产出一张术语表、现有文件中译法不一致的术语清单，以及留给律师决定的待定选项。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1526,
+      "findings": [],
+      "fingerprint": "47c2051ddff5d734"
     },
     {
       "name": "law-matter-glossary",
@@ -36664,6 +37224,20 @@
     },
     {
       "name": "law-matter-opening-checklist",
+      "path": "skills-i18n/zh/law-matter-opening-checklist",
+      "description": "准备新案件立案所需的材料：供利益冲突检索使用的当事人清单（中英文名称照正式写法）、企业集团和相对方、检索结果摘要（供合伙人决定）、委托范围、尚未完成的客户身份识别事项以及需要记录的收费安排。当被要求新开一个案件、准备利益冲突核查、新案件立案要准备什么、整理利益冲突核查结果，或接收新客户时使用。产出一份当事人附表、一份附待决事项的冲突检索结果摘要，以及一份带负责人的立案核对清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1663,
+      "findings": [],
+      "fingerprint": "c56c48318b6e7238"
+    },
+    {
+      "name": "law-matter-opening-checklist",
       "path": "skills/law-matter-opening-checklist",
       "description": "Prepare the papers to open a new matter: a party list for the conflict search with names in English and Chinese as officially written, corporate group and counterparties, a summary of what the search ",
       "grade": "A",
@@ -36689,6 +37263,20 @@
       "bytes": 3617,
       "findings": [],
       "fingerprint": "1688733e42d7062d"
+    },
+    {
+      "name": "law-multi-jurisdiction-matrix",
+      "path": "skills-i18n/zh/law-multi-jurisdiction-matrix",
+      "description": "把同一组法律问题放到几个法域之间，做成一张可以比较的表：问题的写法要让每一个都能简短作答，每个法域一栏，只根据所提供的当地律师答复填写，记录来源和把握程度，并提炼出影响交易的差异。当被要求比较各国的情况、做一份多法域调查、做多法域对比表，或汇总当地律师的意见时使用。产出对照表、缺失或无法比较的答复清单，以及一页给客户的差异摘要。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1553,
+      "findings": [],
+      "fingerprint": "e3a6c12996fd76be"
     },
     {
       "name": "law-multi-jurisdiction-matrix",
@@ -36720,6 +37308,20 @@
     },
     {
       "name": "law-outbound-approval-questions",
+      "path": "skills-i18n/zh/law-outbound-approval-questions",
+      "description": "准备中国公司的团队及其中国律师就境外投资或海外项目的审批和备案需要解决的问题：可能涉及哪些主管部门、各自的触发条件、相对于签约和交割的先后顺序、外汇手续、相关的国有资产程序，以及这些事项如何写成交易文件中的条件。当被要求回答境外投资需要哪些审批、境外投资要办哪些审批备案、ODI 流程要问什么，或编制一份条件时间表时使用。产出向中国律师提出的问题清单、决定答案的交易特征事实表，以及一张所有期间都留给",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1713,
+      "findings": [],
+      "fingerprint": "e3c8aa4c275c8290"
+    },
+    {
+      "name": "law-outbound-approval-questions",
       "path": "skills/law-outbound-approval-questions",
       "description": "Prepare the questions a Chinese company's team and its PRC counsel need to settle on approvals and filings for an outbound investment or overseas project: which authorities may be involved, what trigg",
       "grade": "A",
@@ -36745,6 +37347,20 @@
       "bytes": 4061,
       "findings": [],
       "fingerprint": "f19acac0bc01cf65"
+    },
+    {
+      "name": "law-overseas-bid-risk-questions",
+      "path": "skills-i18n/zh/law-overseas-bid-risk-questions",
+      "description": "准备中国承包商或投资人在投标境外基础设施或能源项目之前应当过一遍的问题清单：合同及其风险分配、付款保障、业主和资金来源、当地法律和许可、税务、劳工和签证、货币、安保和保险、争议解决和执行，每一项都写成问题并注明谁能回答。当被要求回答海外投标前应该查什么、海外项目投标前要问哪些问题、一带一路项目风险清单，或在决定是否投标的阶段审阅招标文件时使用。产出按主题分类并注明负责人的问题清单、所提供招标文件中",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1734,
+      "findings": [],
+      "fingerprint": "d8fae86e8ea7c477"
     },
     {
       "name": "law-overseas-bid-risk-questions",
@@ -36776,6 +37392,20 @@
     },
     {
       "name": "law-particular-conditions-comparison",
+      "path": "skills-i18n/zh/law-particular-conditions-comparison",
+      "description": "把合同的专用条件与你提供的标准范本通用条件逐条比较：删了什么、加了什么、改了什么措辞，每处改动对哪一方有利，以及哪些改动涉及工期、费用、风险或通知。当被要求回答他们相对标准范本改了什么、专用条款改了什么、把这份合同与 FIDIC 对照，或向投标团队说明修订内容时使用。产出一张引用新旧原文的对照表、一份按重要程度排序的关键改动清单，以及一页中英文摘要。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1589,
+      "findings": [],
+      "fingerprint": "738b0785f6ec2137"
+    },
+    {
+      "name": "law-particular-conditions-comparison",
       "path": "skills/law-particular-conditions-comparison",
       "description": "Compare a contract's particular conditions against the standard form general conditions you supply, clause by clause: what was deleted, added or reworded, which party each change favours, and which ch",
       "grade": "A",
@@ -36801,6 +37431,20 @@
       "bytes": 4035,
       "findings": [],
       "fingerprint": "3b30e06d97cf4f5b"
+    },
+    {
+      "name": "law-payment-certificate-tracker",
+      "path": "skills-i18n/zh/law-payment-certificate-tracker",
+      "description": "根据文件建立施工合同项下付款申请、付款证书和付款的台账：每一期申请的日期和金额、核证了多少及何时核证、付了多少及何时付、扣款及所给理由、已扣留和已返还的保留金、已扣回的预付款，以及按合同原文哪些期间被错过。当被要求跟踪付款证书、整理付款证书和保留金台账、对方欠我们多少，或为付款索赔或暂停施工通知做准备时使用。产出台账表、未付款和核证不足汇总、被错过的期间清单，以及需要向律师提出的后续事项。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1726,
+      "findings": [],
+      "fingerprint": "655c1dade92c0255"
     },
     {
       "name": "law-payment-certificate-tracker",
@@ -36832,6 +37476,20 @@
     },
     {
       "name": "law-pitch-tailoring",
+      "path": "skills-i18n/zh/law-pitch-tailoring",
+      "description": "针对一份征求建议书定制投标文件或业绩说明：读懂客户的要求，从所提供的案件清单中找出律所与之匹配的经验，挑选并排列案例，用英文和中文起草应答章节，并标出律所无法举证的要求。当被要求回应这份 RFP、定制我们的业绩材料、准备律所投标文件、整理相关业绩，或准备入库申请材料时使用。产出一张要求对应表、选定的业绩及理由、各章节草稿，以及缺口和保密核查清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1535,
+      "findings": [],
+      "fingerprint": "f1222c19fe45c9c7"
+    },
+    {
+      "name": "law-pitch-tailoring",
       "path": "skills/law-pitch-tailoring",
       "description": "Tailor a pitch or credentials statement to a request for proposal: read what the client asks for, match it to the firm's experience from the matter list supplied, choose and order the examples, draft ",
       "grade": "A",
@@ -36857,6 +37515,20 @@
       "bytes": 3827,
       "findings": [],
       "fingerprint": "209a3bfb90fd58b9"
+    },
+    {
+      "name": "law-procedural-timetable-builder",
+      "path": "skills-i18n/zh/law-procedural-timetable-builder",
+      "description": "把程序令、仲裁庭指令或商定的时间表变成可执行的工作计划：每个步骤及其指令所定的日期、负责的一方、须提交什么以及形式和语言、背后的内部任务和所需提前量，以及与团队所列节假日或其他期限的冲突。当被要求编制程序时间表、把第一号程序令变成任务清单、把程序令整理成时间表，或规划团队到开庭为止的工作时使用。产出一张照程序令抄录的时间表、一份内部倒排计划，以及需要提出的程序令含糊之处清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1633,
+      "findings": [],
+      "fingerprint": "09653f976eda4e52"
     },
     {
       "name": "law-procedural-timetable-builder",
@@ -36888,6 +37560,20 @@
     },
     {
       "name": "law-quantum-claim-schedule",
+      "path": "skills-i18n/zh/law-quantum-claim-schedule",
+      "description": "为建设工程争议中主张的金额建立明细表：每个索赔项目的合同依据、数字的构成、证明它的文件、哪些仍是估算，以及各项目之间的重叠，只使用所提供的数字。当被要求列明索赔金额、整理索赔金额明细、准备索赔项目明细表，或为造价专家准备索赔材料时使用。产出索赔项目表、证据缺口清单、重复计算核查，以及向造价专家提出的问题。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1639,
+      "findings": [],
+      "fingerprint": "20760f61d22cf0be"
+    },
+    {
+      "name": "law-quantum-claim-schedule",
       "path": "skills/law-quantum-claim-schedule",
       "description": "Build a schedule of the money claimed in a construction dispute: each head of claim with the contractual basis, how the figure is made up, the documents that prove it, what is still estimated, and ove",
       "grade": "A",
@@ -36913,6 +37599,20 @@
       "bytes": 4440,
       "findings": [],
       "fingerprint": "f003a1c4c58e1742"
+    },
+    {
+      "name": "law-regional-counsel-question-pack",
+      "path": "skills-i18n/zh/law-regional-counsel-question-pack",
+      "description": "为某一区域（英国、欧洲大陆、中东、东南亚或非洲）的项目或投资汇集向当地律师提出的问题，按主题以及不同法律传统之间容易出现差异之处编排，让跨多个国家工作的团队对每个国家问同样的问题：每一项都是问题，一概不作回答。当被要求回答在这个国家该问当地律师什么、这个国家的项目要问当地律师什么、新法域的标准问题，或为某个区域的第一个项目做准备时使用。产出按主题分类并说明理由的问题包、需要先提供给律师的事实，以及",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1858,
+      "findings": [],
+      "fingerprint": "871fdc70bb31d648"
     },
     {
       "name": "law-regional-counsel-question-pack",
@@ -36944,6 +37644,20 @@
     },
     {
       "name": "law-research-memo",
+      "path": "skills-i18n/zh/law-research-memo",
+      "description": "根据实习律师或律师助理收集的材料搭建一份研究备忘录：所问的问题、附把握程度的简短回答、所假设的事实、找到的来源及其各自的内容、分析、没有核查的内容，以及什么会改变答案。当被要求把我的研究写出来、起草研究备忘录、写法律研究备忘录、把查到的资料整理成 memo，或在交给合伙人之前检查一份备忘录时使用。产出备忘录、一张按所提供的精确出处列明的来源表，以及一份坦率的局限清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1526,
+      "findings": [],
+      "fingerprint": "240a7c6b342e0731"
+    },
+    {
+      "name": "law-research-memo",
       "path": "skills/law-research-memo",
       "description": "Structure a research memo from the materials a trainee or paralegal has gathered: the question as asked, a short answer with its confidence, the facts assumed, the sources found with what each says, t",
       "grade": "A",
@@ -36969,6 +37683,20 @@
       "bytes": 4084,
       "findings": [],
       "fingerprint": "b11c1e765a0ce906"
+    },
+    {
+      "name": "law-sanctions-screening-questions",
+      "path": "skills-i18n/zh/law-sanctions-screening-questions",
+      "description": "为可能涉及制裁或出口管制的交易、交易对方或货物运输准备筛查问题：当事人及其股权结构、货物、技术和最终用途、地点、付款路径和币种、与每一项可能适用的制度之间的连接点、合同保护条款，以及应当停下来上报的节点。当被要求回答要不要做制裁核查、制裁和出口管制要筛查什么、筛查这个交易对方，或为合规审查准备一项交易时使用。产出一份事实问卷、一张按制度列明可能触及之处并附向专业律师提问的表、停止并上报的触发条件，",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1753,
+      "findings": [],
+      "fingerprint": "38dd5aff41171930"
     },
     {
       "name": "law-sanctions-screening-questions",
@@ -37000,6 +37728,20 @@
     },
     {
       "name": "law-settlement-options-paper",
+      "path": "skills-i18n/zh/law-settlement-options-paper",
+      "description": "为正在决定是否和解、如何和解项目争议的客户撰写方案分析：争议目前的状况、每个选项（继续、谈判、调解、按既定条件和解）及律师所评估的费用、耗时和风险、可以交换的非金钱条件、客户需要的审批，以及需要作出的决定，中英文对照。当被要求准备和解分析、写一份和解方案分析、客户该不该和解，或在不损害权益的会谈之前向管理层汇报时使用。产出一份附比较表的双语方案分析、按指示列明开价、目标和底线的谈判方案，以及和解协",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1823,
+      "findings": [],
+      "fingerprint": "e4951c0365107e2f"
+    },
+    {
+      "name": "law-settlement-options-paper",
       "path": "skills/law-settlement-options-paper",
       "description": "Write an options paper for a client deciding whether and how to settle a project dispute: where the dispute stands, each option (continue, negotiate, mediate, settle on stated terms) with what it woul",
       "grade": "A",
@@ -37025,6 +37767,20 @@
       "bytes": 3781,
       "findings": [],
       "fingerprint": "15b3ed8defba0538"
+    },
+    {
+      "name": "law-soe-approval-paper",
+      "path": "skills-i18n/zh/law-soe-approval-paper",
+      "description": "用中文起草国有企业团队就境外投资或项目提交决策会议的材料中的法律部分：交易内容、合同结构、主要法律风险及针对每一项拟采取的措施、尚未落实的事项和条件，以及注明出处和日期的外部律师意见。当被要求为上会材料写法律风险部分、起草上会材料的法律风险部分、给党委会、董事会准备汇报材料，或协助客户法务部为决策会议做准备时使用。产出采用此类材料正式文风的法律部分、一张风险与措施表，以及必须由客户自己的法务部和中",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1664,
+      "findings": [],
+      "fingerprint": "c4793494e48e7379"
     },
     {
       "name": "law-soe-approval-paper",
@@ -37056,6 +37812,20 @@
     },
     {
       "name": "law-spa-sha-issues-list",
+      "path": "skills-i18n/zh/law-spa-sha-issues-list",
+      "description": "站在一方的立场，根据股权收购协议或股东协议草稿建立问题清单：价格机制、先决条件和最后截止日、保证及其限制、赔偿、公司治理和保留事项、出资义务、转让限制、僵局和退出，每一项列明条款号、草稿的立场、拟提出的立场和退让方案。当被要求就 SPA 准备问题清单、整理股权收购协议问题清单、审阅股东协议，或为谈判电话会做准备时使用。产出按重要程度排序的问题表、空白和不一致之处的清单，以及需要客户作出的决定（中英",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1692,
+      "findings": [],
+      "fingerprint": "a0bf77995035e357"
+    },
+    {
+      "name": "law-spa-sha-issues-list",
       "path": "skills/law-spa-sha-issues-list",
       "description": "Build an issues list from a draft share purchase agreement or shareholders' agreement for one side: price mechanics, conditions and long-stop, warranties and limits, indemnities, governance and reserv",
       "grade": "A",
@@ -37081,6 +37851,20 @@
       "bytes": 3877,
       "findings": [],
       "fingerprint": "4eaffd3871a598ec"
+    },
+    {
+      "name": "law-subcontract-back-to-back-check",
+      "path": "skills-i18n/zh/law-subcontract-back-to-back-check",
+      "description": "对照主合同检查分包合同在背靠背安排上的缺口：范围、工期和通知期限、付款和“业主付款后再付款”条款、责任上限和赔偿、保函、缺陷责任期、变更、终止、主合同义务的传递以及争议解决。当被要求检查分包合同是否背靠背、分包合同和主合同对得上吗、对照主合同审阅分包合同，或找出我方的缺口风险时使用。产出一张引用条款原文的并列对照表、按风险敞口排序的缺口清单，以及分包合同的起草要点。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1667,
+      "findings": [],
+      "fingerprint": "d16b1974eaf3c8d5"
     },
     {
       "name": "law-subcontract-back-to-back-check",
@@ -37112,6 +37896,20 @@
     },
     {
       "name": "law-termination-notice-check",
+      "path": "skills-i18n/zh/law-termination-notice-check",
+      "description": "对照合同自身的程序核查一份已发出或已收到的解除合同通知：所依据的理由、要求先行发出的通知和补救期、应由谁发给谁、形式和送达方式、按原文的时间要求，以及合同规定各方随后必须做什么。当被要求检查这份解约通知、对方发来解约通知怎么办、我们是否已具备解约条件，或在解约前审阅一份整改通知时使用。产出合同要求与实际做法的逐步对照、提交律师的瑕疵和风险清单、立即要做的事，以及保留权利函草稿。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1703,
+      "findings": [],
+      "fingerprint": "e51d076ce518365e"
+    },
+    {
+      "name": "law-termination-notice-check",
       "path": "skills/law-termination-notice-check",
       "description": "Check a notice of termination, given or received, against the contract's own procedure: the ground relied on, prior notices and cure periods required, who must give it and to whom, form and method, ti",
       "grade": "A",
@@ -37137,6 +37935,20 @@
       "bytes": 3477,
       "findings": [],
       "fingerprint": "17185e4966c538a7"
+    },
+    {
+      "name": "law-time-narrative-cleaner",
+      "path": "skills-i18n/zh/law-time-narrative-cleaner",
+      "description": "把粗略的工时笔记整理成清楚的计费描述：每项任务一条，写明做了什么、针对什么、为了什么目的，采用律所或客户要求的文风，不改动所记录的时间，也不添加笔记中没有体现的工作。当被要求整理我的工时条目、把我的工时写出来、整理工时记录、把工时描述写规范，或在出账单前准备工时描述时使用。产出一张整理后的条目表、过于含糊而无法成文的笔记清单，以及可能违反所提供的客户计费指引的条目。",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1518,
+      "findings": [],
+      "fingerprint": "d9d271961dafcd44"
     },
     {
       "name": "law-time-narrative-cleaner",
@@ -37168,6 +37980,20 @@
     },
     {
       "name": "law-translation-review",
+      "path": "skills-i18n/zh/law-translation-review",
+      "description": "审校中英文之间的法律翻译，查的是含义的偏移而不是文风：义务被加强或削弱、条件被漏掉、定义术语被打乱、数字、日期和当事人名称被改动，以及歧义被悄悄地按一种理解处理。当被要求检查这份翻译、审校一份翻译的合同或诉辩文书、审校法律翻译、看看翻译有没有问题，或在提交前签发一份译文时使用。产出一张按严重程度分类的错误表、每一处的更正措辞，以及原文中译者不得不作出取舍的歧义清单。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1564,
+      "findings": [],
+      "fingerprint": "14acb541a1c6ef53"
+    },
+    {
+      "name": "law-translation-review",
       "path": "skills/law-translation-review",
       "description": "Review a legal translation between English and Chinese for shifts in meaning, not style: obligations strengthened or weakened, conditions dropped, defined terms broken, numbers, dates and party names ",
       "grade": "A",
@@ -37196,6 +38022,20 @@
     },
     {
       "name": "law-variation-log",
+      "path": "skills-i18n/zh/law-variation-log",
+      "description": "根据指令、邮件、会议纪要和报价，建立项目的变更和变更指令台账：指令的内容、由谁发出、有何授权、何时发出、是否符合合同要求的形式、是否已报价、已确认、已付款或有争议，以及发出了什么通知。当被要求列出变更、跟踪变更指令、整理变更台账、哪些变更还没确认价格，或为结算或索赔做准备时使用。产出一张变更表、不符合合同形式要求的指令清单，以及逐项的后续行动。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1532,
+      "findings": [],
+      "fingerprint": "37df46ac69ec0546"
+    },
+    {
+      "name": "law-variation-log",
       "path": "skills/law-variation-log",
       "description": "Build a log of variations and change orders on a project from instructions, emails, minutes and quotations: what was instructed, by whom and with what authority, when, whether in the form the contract",
       "grade": "A",
@@ -37221,6 +38061,20 @@
       "bytes": 4064,
       "findings": [],
       "fingerprint": "15180fdc6a4c4026"
+    },
+    {
+      "name": "law-witness-interview-guide",
+      "path": "skills-i18n/zh/law-witness-interview-guide",
+      "description": "为用中文听取证人陈述、供英文程序使用（或相反）准备访谈提纲：按主题和文件编排的、使用证人语言的开放式问题，每个问题必须涵盖的要点，陈述如何记录和翻译，以及访谈人不得做的事。当被要求为证人访谈做准备、准备证人访谈提纲、为项目经理的证言准备问题，或为讲中文的证人规划证人证言时使用。产出一份与时间线挂钩的双语问题提纲、访谈用的文件清单，以及一份关于记录和翻译、由律师确定的说明。",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 1689,
+      "findings": [],
+      "fingerprint": "f4ccc74355fd56e6"
     },
     {
       "name": "law-witness-interview-guide",
@@ -37568,9 +38422,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 1897,
+      "bytes": 1994,
       "findings": [],
-      "fingerprint": "7cea2ed76fbbbfe9"
+      "fingerprint": "31f150c2506d8478"
     },
     {
       "name": "lease-decoder",
@@ -37722,9 +38576,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3400,
+      "bytes": 3472,
       "findings": [],
-      "fingerprint": "13510969e765a0ac"
+      "fingerprint": "cb20a2fcffcde265"
     },
     {
       "name": "lesson-plan",
@@ -37736,9 +38590,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3400,
+      "bytes": 3472,
       "findings": [],
-      "fingerprint": "13510969e765a0ac"
+      "fingerprint": "cb20a2fcffcde265"
     },
     {
       "name": "lesson-plan-builder",
@@ -37750,9 +38604,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3248,
+      "bytes": 3297,
       "findings": [],
-      "fingerprint": "769dce4b079d985a"
+      "fingerprint": "afd65b0feba1c1d8"
     },
     {
       "name": "lesson-plan-builder",
@@ -37764,9 +38618,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3248,
+      "bytes": 3297,
       "findings": [],
-      "fingerprint": "769dce4b079d985a"
+      "fingerprint": "afd65b0feba1c1d8"
     },
     {
       "name": "level-design-brief",
@@ -38380,9 +39234,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 1985,
+      "bytes": 2082,
       "findings": [],
-      "fingerprint": "15bbadb93bae6b6f"
+      "fingerprint": "706f0278cb4377b3"
     },
     {
       "name": "loan-decoder",
@@ -39318,9 +40172,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 1970,
+      "bytes": 2067,
       "findings": [],
-      "fingerprint": "4afbf523e88b0893"
+      "fingerprint": "75def9de3c29f567"
     },
     {
       "name": "medical-bill-decoder",
@@ -39626,9 +40480,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5926,
+      "bytes": 6023,
       "findings": [],
-      "fingerprint": "8640005878304b2a"
+      "fingerprint": "f3866c7a3960e3a4"
     },
     {
       "name": "meeting-notes",
@@ -42104,9 +42958,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 1887,
+      "bytes": 1984,
       "findings": [],
-      "fingerprint": "9842b715a81d0039"
+      "fingerprint": "0d338a0885003e19"
     },
     {
       "name": "offer-comparison",
@@ -49602,9 +50456,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 1956,
+      "bytes": 2053,
       "findings": [],
-      "fingerprint": "3d33e7bce5384be6"
+      "fingerprint": "2ce6bc37b47e5d2d"
     },
     {
       "name": "resume",
@@ -53323,6 +54177,174 @@
       "bytes": 6360,
       "findings": [],
       "fingerprint": "94c42894cce63925"
+    },
+    {
+      "name": "site-daily-record",
+      "path": "plugins/pm-contract-manager/skills/site-daily-record",
+      "description": "Turn a site team's rough notes, messages and photo captions into a daily record that will stand up later: weather, labour and plant by activity, work done, deliveries, instructions received, delays an",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4194,
+      "findings": [],
+      "fingerprint": "781b97d923e318b5"
+    },
+    {
+      "name": "site-daily-record",
+      "path": "skills/site-daily-record",
+      "description": "Turn a site team's rough notes, messages and photo captions into a daily record that will stand up later: weather, labour and plant by activity, work done, deliveries, instructions received, delays an",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4194,
+      "findings": [],
+      "fingerprint": "781b97d923e318b5"
+    },
+    {
+      "name": "site-early-warning-notice",
+      "path": "plugins/pm-contract-manager/skills/site-early-warning-notice",
+      "description": "Draft an early warning or first notification of an event on site that may affect time, cost or quality: what happened, when the team became aware, the likely effect, what is being done and what is nee",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4150,
+      "findings": [],
+      "fingerprint": "30cd541e13dbe131"
+    },
+    {
+      "name": "site-early-warning-notice",
+      "path": "skills/site-early-warning-notice",
+      "description": "Draft an early warning or first notification of an event on site that may affect time, cost or quality: what happened, when the team became aware, the likely effect, what is being done and what is nee",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4150,
+      "findings": [],
+      "fingerprint": "30cd541e13dbe131"
+    },
+    {
+      "name": "site-instruction-confirmation",
+      "path": "plugins/pm-contract-manager/skills/site-instruction-confirmation",
+      "description": "Write the same-day confirmation of an instruction given orally or by message on site: who said what, when and where, what the team understands it must do, the likely effect on time and cost, and a req",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4257,
+      "findings": [],
+      "fingerprint": "ec30b691c7b66c9a"
+    },
+    {
+      "name": "site-instruction-confirmation",
+      "path": "skills/site-instruction-confirmation",
+      "description": "Write the same-day confirmation of an instruction given orally or by message on site: who said what, when and where, what the team understands it must do, the likely effect on time and cost, and a req",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4257,
+      "findings": [],
+      "fingerprint": "ec30b691c7b66c9a"
+    },
+    {
+      "name": "site-monthly-record-pack",
+      "path": "plugins/pm-contract-manager/skills/site-monthly-record-pack",
+      "description": "Assemble the month's site records into one indexed pack for the contract file: progress against programme, labour and plant histograms, events and notices, instructions and variations, photographs by ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3881,
+      "findings": [],
+      "fingerprint": "eab45120d7c1c07c"
+    },
+    {
+      "name": "site-monthly-record-pack",
+      "path": "skills/site-monthly-record-pack",
+      "description": "Assemble the month's site records into one indexed pack for the contract file: progress against programme, labour and plant histograms, events and notices, instructions and variations, photographs by ",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 3881,
+      "findings": [],
+      "fingerprint": "eab45120d7c1c07c"
+    },
+    {
+      "name": "site-notices-register",
+      "path": "plugins/pm-contract-manager/skills/site-notices-register",
+      "description": "Build and maintain the register of notices on a construction contract from the site side: every notice sent and received, the clause it was given under, the date, how it was served, the reply due, and",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4083,
+      "findings": [],
+      "fingerprint": "f1c6ae4e154bd766"
+    },
+    {
+      "name": "site-notices-register",
+      "path": "skills/site-notices-register",
+      "description": "Build and maintain the register of notices on a construction contract from the site side: every notice sent and received, the clause it was given under, the date, how it was served, the reply due, and",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4083,
+      "findings": [],
+      "fingerprint": "f1c6ae4e154bd766"
+    },
+    {
+      "name": "site-payment-application-check",
+      "path": "plugins/pm-contract-manager/skills/site-payment-application-check",
+      "description": "Check an interim payment application before it is submitted, or a certificate or pay-less notice when it comes back: quantities and percentages against the progress records, rates against the contract",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4389,
+      "findings": [],
+      "fingerprint": "ff07c4dc7dcf231f"
+    },
+    {
+      "name": "site-payment-application-check",
+      "path": "skills/site-payment-application-check",
+      "description": "Check an interim payment application before it is submitted, or a certificate or pay-less notice when it comes back: quantities and percentages against the progress records, rates against the contract",
+      "grade": "A",
+      "score": 100,
+      "tier": 0,
+      "tier_name": "text",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 4389,
+      "findings": [],
+      "fingerprint": "ff07c4dc7dcf231f"
     },
     {
       "name": "site-safety-briefing",
@@ -59320,9 +60342,9 @@
       "tier_name": "text",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 1894,
+      "bytes": 1991,
       "findings": [],
-      "fingerprint": "7b93820f22f68b20"
+      "fingerprint": "f9d2a47c700aefa3"
     },
     {
       "name": "tos-decoder",
@@ -62120,9 +63142,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 6231,
+      "bytes": 6227,
       "findings": [],
-      "fingerprint": "eb1338b07a4e59e4"
+      "fingerprint": "af274a2d2fac1769"
     },
     {
       "name": "which-skill",
@@ -62134,9 +63156,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 6231,
+      "bytes": 6227,
       "findings": [],
-      "fingerprint": "eb1338b07a4e59e4"
+      "fingerprint": "af274a2d2fac1769"
     },
     {
       "name": "whiteboard-to-spec",

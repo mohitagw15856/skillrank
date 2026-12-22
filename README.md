@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="skillrank — what can this agent skill actually do to your machine?" width="820">
 
-![repos](https://img.shields.io/badge/repos-4-blue) ![skills](https://img.shields.io/badge/skills%20scanned-4,623-blue) ![exec](https://img.shields.io/badge/can%20run%20commands-797-orange) ![f](https://img.shields.io/badge/graded%20F-3-red) ![cost](https://img.shields.io/badge/cost%20to%20run-%240.00-brightgreen)
+![repos](https://img.shields.io/badge/repos-4-blue) ![skills](https://img.shields.io/badge/skills%20scanned-4,696-blue) ![exec](https://img.shields.io/badge/can%20run%20commands-797-orange) ![f](https://img.shields.io/badge/graded%20F-3-red) ![cost](https://img.shields.io/badge/cost%20to%20run-%240.00-brightgreen)
 
 <img src="assets/demo.gif" alt="skillrank in action" width="820">
 
@@ -24,13 +24,13 @@ npx @mohitagw15856/skillrank . --min B                 # exit 1 in CI if anythin
 
 No API key, no account, no model call. (The bare name `skillrank` on npm belongs to a different agent-skills project, which is why this one is scoped.)
 
-No API key. No account. No model call. **No tokens spent** — this is regex and file reads, which is a deliberate design constraint: the moment grading costs money per skill, coverage becomes a budget decision and the long tail never gets scanned. The 4,623 skills below were graded in under five seconds for nothing.
+No API key. No account. No model call. **No tokens spent** — this is regex and file reads, which is a deliberate design constraint: the moment grading costs money per skill, coverage becomes a budget decision and the long tail never gets scanned. The 4,696 skills below were graded in under five seconds for nothing.
 
 ## The leaderboard
 
 | Repo | Skills | Avg | Grades | Can run commands | Report |
 | --- | --: | --: | --- | --: | --- |
-| [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 4,168 | **99.8** | A 4151 · B 10 · C 5 · D 2 | 374 (9%) | [details](reports/pm-claude-skills.md) |
+| [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 4,241 | **99.8** | A 4224 · B 10 · C 5 · D 2 | 374 (9%) | [details](reports/pm-claude-skills.md) |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | **97.4** | A 14 · B 1 | 12 (80%) | [details](reports/obra-superpowers.md) |
 | [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | 420 | **95.2** | A 367 · B 25 · C 15 · D 11 · F 2 | 400 (95%) | [details](reports/borghei-claude-skills.md) |
 | [anthropics/skills](https://github.com/anthropics/skills) | 20 | **88.6** | A 15 · B 3 · D 1 · F 1 | 11 (55%) | [details](reports/anthropics-skills.md) |
