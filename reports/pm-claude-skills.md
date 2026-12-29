@@ -2,9 +2,9 @@
 
 Source: https://github.com/mohitagw15856/pm-claude-skills
 
-**4241 skills · average 99.8/100 · scanned 2026-12-22 with scanner v1**
+**4244 skills · average 99.8/100 · scanned 2026-12-29 with scanner v1**
 
-Grades: A 4224 · B 10 · C 5 · D 2
+Grades: A 4227 · B 10 · C 5 · D 2
 
 ## Capability profile
 
@@ -12,7 +12,7 @@ Grades: A 4224 · B 10 · C 5 · D 2
 | :-: | --- | --: |
 | T0 text | Text in, text out. Touches nothing. | 1178 |
 | T1 read | Reads files in the working directory. | 503 |
-| T2 write | Writes or edits files. | 2186 |
+| T2 write | Writes or edits files. | 2189 |
 | T3 exec | Runs shell commands or bundled scripts. | 374 |
 | T4 remote | Executes code or instructions fetched from the network. | 0 |
 

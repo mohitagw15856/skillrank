@@ -2,13 +2,13 @@
   "slug": "pm-claude-skills",
   "name": "pm-claude-skills",
   "url": "https://github.com/mohitagw15856/pm-claude-skills",
-  "scanned_at": "2026-12-22",
+  "scanned_at": "2026-12-29",
   "scanner_version": 1,
-  "skill_count": 4241,
+  "skill_count": 4244,
   "average_score": 99.8,
   "repo_grade": "A",
   "distribution": {
-    "A": 4224,
+    "A": 4227,
     "B": 10,
     "C": 5,
     "D": 2,
@@ -17,7 +17,7 @@
   "tiers": {
     "0": 1178,
     "1": 503,
-    "2": 2186,
+    "2": 2189,
     "3": 374,
     "4": 0
   },
@@ -103,7 +103,7 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 16451,
+      "bytes": 16548,
       "findings": [
         {
           "id": "privilege-escalation",
@@ -157,7 +157,7 @@
           "rollup": true
         }
       ],
-      "fingerprint": "1a66e08b1e21d43e"
+      "fingerprint": "8ef57c4922b4b346"
     },
     {
       "name": "load-testing-plan",
@@ -169,7 +169,7 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 16451,
+      "bytes": 16548,
       "findings": [
         {
           "id": "privilege-escalation",
@@ -223,7 +223,7 @@
           "rollup": true
         }
       ],
-      "fingerprint": "1a66e08b1e21d43e"
+      "fingerprint": "8ef57c4922b4b346"
     },
     {
       "name": "thumbnail-creator",
@@ -12024,9 +12024,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 15825,
+      "bytes": 15911,
       "findings": [],
-      "fingerprint": "6297041044f23980"
+      "fingerprint": "0eefe72a8456f093"
     },
     {
       "name": "changelog-generator",
@@ -12038,9 +12038,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 15825,
+      "bytes": 15911,
       "findings": [],
-      "fingerprint": "6297041044f23980"
+      "fingerprint": "0eefe72a8456f093"
     },
     {
       "name": "changelog-generator",
@@ -12052,9 +12052,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 15825,
+      "bytes": 15911,
       "findings": [],
-      "fingerprint": "6297041044f23980"
+      "fingerprint": "0eefe72a8456f093"
     },
     {
       "name": "changelog-writer",
@@ -20698,9 +20698,9 @@
       "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3663,
+      "bytes": 3760,
       "findings": [],
-      "fingerprint": "ef89ea0ed38075d5"
+      "fingerprint": "b8354c792972406b"
     },
     {
       "name": "contract-review",
@@ -20712,9 +20712,9 @@
       "tier_name": "read",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3663,
+      "bytes": 3760,
       "findings": [],
-      "fingerprint": "ef89ea0ed38075d5"
+      "fingerprint": "b8354c792972406b"
     },
     {
       "name": "contractor-dispute",
@@ -22756,9 +22756,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 18076,
+      "bytes": 18162,
       "findings": [],
-      "fingerprint": "5ef1c188ac4d6c5e"
+      "fingerprint": "2f207cd206f8cfc3"
     },
     {
       "name": "database-migration-plan",
@@ -22770,9 +22770,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 18076,
+      "bytes": 18162,
       "findings": [],
-      "fingerprint": "5ef1c188ac4d6c5e"
+      "fingerprint": "2f207cd206f8cfc3"
     },
     {
       "name": "database-schema-design",
@@ -25010,9 +25010,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 20123,
+      "bytes": 20204,
       "findings": [],
-      "fingerprint": "0782c2067ddad189"
+      "fingerprint": "c5f423482302a7ef"
     },
     {
       "name": "discovery-interview-guide",
@@ -25024,9 +25024,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 20123,
+      "bytes": 20204,
       "findings": [],
-      "fingerprint": "0782c2067ddad189"
+      "fingerprint": "c5f423482302a7ef"
     },
     {
       "name": "discovery-interview-guide",
@@ -25038,9 +25038,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 20123,
+      "bytes": 20204,
       "findings": [],
-      "fingerprint": "0782c2067ddad189"
+      "fingerprint": "c5f423482302a7ef"
     },
     {
       "name": "dispute-letter",
@@ -27603,6 +27603,20 @@
       "bytes": 5665,
       "findings": [],
       "fingerprint": "ac06673f99245425"
+    },
+    {
+      "name": "exit-ticket-triage",
+      "path": "skills/exit-ticket-triage",
+      "description": "Check what an exit ticket can tell a teacher before planning a reteach. Use when a teacher shares anonymous answers after class and asks whether the wording or the underlying idea caused trouble. Prod",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5480,
+      "findings": [],
+      "fingerprint": "ee9a15197f210b25"
     },
     {
       "name": "exit-waterfall",
@@ -32052,9 +32066,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5879,
+      "bytes": 5984,
       "findings": [],
-      "fingerprint": "1a05a2fd7a4a4239"
+      "fingerprint": "0d558ef11d9a5fe0"
     },
     {
       "name": "hiring-rubric",
@@ -32066,9 +32080,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5879,
+      "bytes": 5984,
       "findings": [],
-      "fingerprint": "1a05a2fd7a4a4239"
+      "fingerprint": "0d558ef11d9a5fe0"
     },
     {
       "name": "hk-cantonese-copy",
@@ -34488,9 +34502,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5293,
+      "bytes": 5390,
       "findings": [],
-      "fingerprint": "b7d7b4a0e86b1f5b"
+      "fingerprint": "c3f7e70f6f559adc"
     },
     {
       "name": "investor-update",
@@ -34502,9 +34516,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 5293,
+      "bytes": 5390,
       "findings": [],
-      "fingerprint": "b7d7b4a0e86b1f5b"
+      "fingerprint": "c3f7e70f6f559adc"
     },
     {
       "name": "invoice-generator",
@@ -40368,9 +40382,9 @@
       "tier_name": "write",
       "file_count": 5,
       "unscanned_files": 0,
-      "bytes": 27053,
+      "bytes": 27146,
       "findings": [],
-      "fingerprint": "aa56721ae89bafdd"
+      "fingerprint": "39f4977b128446ad"
     },
     {
       "name": "meeting-notes",
@@ -40382,9 +40396,9 @@
       "tier_name": "write",
       "file_count": 5,
       "unscanned_files": 0,
-      "bytes": 27053,
+      "bytes": 27146,
       "findings": [],
-      "fingerprint": "aa56721ae89bafdd"
+      "fingerprint": "39f4977b128446ad"
     },
     {
       "name": "meeting-notes",
@@ -40396,9 +40410,9 @@
       "tier_name": "write",
       "file_count": 5,
       "unscanned_files": 0,
-      "bytes": 27053,
+      "bytes": 27146,
       "findings": [],
-      "fingerprint": "aa56721ae89bafdd"
+      "fingerprint": "39f4977b128446ad"
     },
     {
       "name": "meeting-notes",
@@ -40494,9 +40508,9 @@
       "tier_name": "write",
       "file_count": 5,
       "unscanned_files": 0,
-      "bytes": 27053,
+      "bytes": 27146,
       "findings": [],
-      "fingerprint": "aa56721ae89bafdd"
+      "fingerprint": "39f4977b128446ad"
     },
     {
       "name": "meeting-prep-live",
@@ -42221,6 +42235,20 @@
       "fingerprint": "7d929b267d524985"
     },
     {
+      "name": "next-day-recheck",
+      "path": "skills/next-day-recheck",
+      "description": "Prepare a short classroom response to an exit ticket and close the loop after the next lesson. Use when a teacher brings a Recheck brief, asks for a timed opening activity or returns with an anonymous",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 6344,
+      "findings": [],
+      "fingerprint": "dd960f8e4f871a0d"
+    },
+    {
       "name": "ng-payslip-decoder",
       "path": "plugins/pm-africa/skills/ng-payslip-decoder",
       "description": "Decode a Nigerian payslip line by line: gross pay and its components, PAYE income tax, pension, National Housing Fund, health insurance and other deductions, and whether net pay adds up, with a note o",
@@ -43336,9 +43364,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4314,
+      "bytes": 4395,
       "findings": [],
-      "fingerprint": "cf45b4538fdb4045"
+      "fingerprint": "3a88f7236256e177"
     },
     {
       "name": "onboarding-plan",
@@ -43350,9 +43378,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 4314,
+      "bytes": 4395,
       "findings": [],
-      "fingerprint": "cf45b4538fdb4045"
+      "fingerprint": "3a88f7236256e177"
     },
     {
       "name": "oncall-handoff",
@@ -43941,6 +43969,20 @@
       "bytes": 4774,
       "findings": [],
       "fingerprint": "8521f9ef3d43eca7"
+    },
+    {
+      "name": "parallel-quiz-forms",
+      "path": "skills/parallel-quiz-forms",
+      "description": "Build and check parallel versions of a classroom quiz. Use when a teacher needs a makeup quiz, a Form B after the key was shared, or a check that two versions ask for the same work. Produces student c",
+      "grade": "A",
+      "score": 100,
+      "tier": 2,
+      "tier_name": "write",
+      "file_count": 1,
+      "unscanned_files": 0,
+      "bytes": 5274,
+      "findings": [],
+      "fingerprint": "2518a80ad0d9cfd6"
     },
     {
       "name": "parent-communication",
@@ -46332,9 +46374,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 16715,
+      "bytes": 16806,
       "findings": [],
-      "fingerprint": "a3656e20c47aa901"
+      "fingerprint": "8d50e29005372344"
     },
     {
       "name": "pr-description-writer",
@@ -46346,9 +46388,9 @@
       "tier_name": "write",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 16715,
+      "bytes": 16806,
       "findings": [],
-      "fingerprint": "a3656e20c47aa901"
+      "fingerprint": "8d50e29005372344"
     },
     {
       "name": "prd-template",
@@ -46906,9 +46948,9 @@
       "tier_name": "exec",
       "file_count": 2,
       "unscanned_files": 0,
-      "bytes": 9323,
+      "bytes": 9419,
       "findings": [],
-      "fingerprint": "c3cde748f23ed3f8"
+      "fingerprint": "def090f3f84ff6d6"
     },
     {
       "name": "pricing-strategy",
@@ -46920,9 +46962,9 @@
       "tier_name": "exec",
       "file_count": 2,
       "unscanned_files": 0,
-      "bytes": 9323,
+      "bytes": 9419,
       "findings": [],
-      "fingerprint": "c3cde748f23ed3f8"
+      "fingerprint": "def090f3f84ff6d6"
     },
     {
       "name": "pricing-your-services",
@@ -48068,9 +48110,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3694,
+      "bytes": 3784,
       "findings": [],
-      "fingerprint": "860ac8ae79af9fc9"
+      "fingerprint": "471464e409a0ab4e"
     },
     {
       "name": "proposal-writer",
@@ -48082,9 +48124,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 3694,
+      "bytes": 3784,
       "findings": [],
-      "fingerprint": "860ac8ae79af9fc9"
+      "fingerprint": "471464e409a0ab4e"
     },
     {
       "name": "pt-client-intake-summary",
@@ -48600,9 +48642,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 8720,
+      "bytes": 8810,
       "findings": [],
-      "fingerprint": "b91b03c12f7e28ae"
+      "fingerprint": "f24d7334bb1eb8c6"
     },
     {
       "name": "raci-matrix",
@@ -48614,9 +48656,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 8720,
+      "bytes": 8810,
       "findings": [],
-      "fingerprint": "b91b03c12f7e28ae"
+      "fingerprint": "f24d7334bb1eb8c6"
     },
     {
       "name": "rag-architecture-review",
@@ -51030,9 +51072,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 16516,
+      "bytes": 16616,
       "findings": [],
-      "fingerprint": "2694ce2ddd2ee6c1"
+      "fingerprint": "a931f5e028f9bd38"
     },
     {
       "name": "rfc-writer",
@@ -51044,9 +51086,9 @@
       "tier_name": "exec",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 16516,
+      "bytes": 16616,
       "findings": [],
-      "fingerprint": "2694ce2ddd2ee6c1"
+      "fingerprint": "a931f5e028f9bd38"
     },
     {
       "name": "rfp-response",
@@ -51366,9 +51408,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 9562,
+      "bytes": 9673,
       "findings": [],
-      "fingerprint": "a4369ab4a35a5cba"
+      "fingerprint": "fbd8d93fb59437e9"
     },
     {
       "name": "risk-register",
@@ -51380,9 +51422,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 9562,
+      "bytes": 9673,
       "findings": [],
-      "fingerprint": "a4369ab4a35a5cba"
+      "fingerprint": "fbd8d93fb59437e9"
     },
     {
       "name": "rma-failure-analysis",
@@ -51772,9 +51814,9 @@
       "tier_name": "exec",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 23629,
+      "bytes": 23731,
       "findings": [],
-      "fingerprint": "1b8002135d60b6f6"
+      "fingerprint": "7d84df73e004ed2a"
     },
     {
       "name": "runbook-writer",
@@ -51786,9 +51828,9 @@
       "tier_name": "exec",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 23629,
+      "bytes": 23731,
       "findings": [],
-      "fingerprint": "1b8002135d60b6f6"
+      "fingerprint": "7d84df73e004ed2a"
     },
     {
       "name": "runbook-writer",
@@ -51800,9 +51842,9 @@
       "tier_name": "exec",
       "file_count": 4,
       "unscanned_files": 0,
-      "bytes": 23629,
+      "bytes": 23731,
       "findings": [],
-      "fingerprint": "1b8002135d60b6f6"
+      "fingerprint": "7d84df73e004ed2a"
     },
     {
       "name": "runway-calculator",
@@ -56296,9 +56338,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 6456,
+      "bytes": 6544,
       "findings": [],
-      "fingerprint": "9cf93fcd7582b3ae"
+      "fingerprint": "0f295af62b2ec7ac"
     },
     {
       "name": "sql-query-explainer",
@@ -56310,9 +56352,9 @@
       "tier_name": "write",
       "file_count": 1,
       "unscanned_files": 0,
-      "bytes": 6456,
+      "bytes": 6544,
       "findings": [],
-      "fingerprint": "9cf93fcd7582b3ae"
+      "fingerprint": "0f295af62b2ec7ac"
     },
     {
       "name": "stage-payment-shield",
